@@ -582,6 +582,7 @@ export const leadership = [
     startDateTime: '2012-09',
     end: 'Present',
     current: true,
+    featured: true,
     summary:
       'Founded at age 15 to give students in my community the academic support they had no access to.',
     stats: [
@@ -593,6 +594,36 @@ export const leadership = [
       'Grew a self-recruited volunteer effort into a structured program run by 55+ volunteer teachers.',
       'Serve 300+ disadvantaged students a year with free tutoring, mentorship, and school supplies.',
       'Raised funds annually (2015–2019) to support 40+ students from low-income families.',
+    ],
+  },
+  {
+    role: 'Community Engagement Project in Uganda',
+    organization: 'Ashinaga Uganda',
+    category: 'Environment',
+    location: 'Nansana, Uganda',
+    start: 'May 2018',
+    startDateTime: '2018-05',
+    end: 'Jun 2018',
+    endDateTime: '2018-06',
+    highlights: [
+      'Conducted research on the impact of oil disposal from motorcycles in Nansana, Uganda.',
+      'Presented findings to the Nansana community and stakeholders.',
+      'Collaborated with a diverse group of students from different African countries.',
+    ],
+  },
+  {
+    role: 'STEM Teacher',
+    organization: 'Ethio-Five Project',
+    category: 'Education',
+    location: 'Adama, Ethiopia',
+    start: 'Jul 2015',
+    startDateTime: '2015-07',
+    end: 'Aug 2015',
+    endDateTime: '2015-08',
+    highlights: [
+      'Provided free educational support to economically disadvantaged students at Burka Boku Primary School in Adama, Ethiopia.',
+      'Developed engaging lesson plans to enhance student learning outcomes.',
+      'Collaborated with teachers and parents to create a supportive learning environment.',
     ],
   },
 ];

@@ -3,7 +3,8 @@ import Reveal from './Reveal';
 import { leadership } from '../data/site';
 
 /**
- * Leadership signature feature highlight with impact stats.
+ * Leadership & volunteering section.
+ * Edit entries in src/data/site.js (`leadership`).
  */
 const Leadership = () => {
   if (leadership.length === 0) return null;
@@ -12,18 +13,19 @@ const Leadership = () => {
     <section className="section" id="leadership" aria-labelledby="leadership-heading">
       <Reveal>
         <div className="section-head">
-          <h2 id="leadership-heading">Leadership</h2>
+          <h2 id="leadership-heading">Leadership &amp; volunteering</h2>
         </div>
         <ul className="lead-list">
           {leadership.map((item) => (
             <li
               key={`${item.organization}-${item.startDateTime}`}
-              className="lead-card is-feature"
+              className={`lead-card${item.featured ? ' is-feature' : ''}`}
             >
               <div className="lead-top">
                 <div className="lead-titles">
                   <div className="teach-top">
                     <h3 className="lead-role">{item.role}</h3>
+                    {item.category && <span className="role-badge">{item.category}</span>}
                     {item.current && (
                       <span className="present-badge">
                         <span className="present-dot" aria-hidden="true" />
