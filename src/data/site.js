@@ -473,6 +473,22 @@ export const experience = [
     ],
   },
   {
+    role: 'Lecturer',
+    organization: "UWE Bristol's International College",
+    type: 'Full-time',
+    location: 'Bristol, England, UK · On-site',
+    start: 'Jan 2023',
+    startDateTime: '2023-01',
+    end: 'Jul 2024',
+    endDateTime: '2024-07',
+    href: 'https://www.uwe.ac.uk/courses/international-study/international-college',
+    highlights: [
+      'Delivered International Year One and A-level equivalent classes at UWEBIC, focusing on Electrical Engineering, Physics, Introduction to Computer Programming in Python, and Mathematics.',
+      'Facilitated student learning through engaging lectures, practical demonstrations, and interactive discussions.',
+      'Implemented innovative teaching strategies to enhance student understanding and academic performance.',
+    ],
+  },
+  {
     role: 'Electronics Design Engineer Intern',
     organization: 'Fosera',
     type: 'Internship',
