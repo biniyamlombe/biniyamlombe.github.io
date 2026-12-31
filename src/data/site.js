@@ -129,6 +129,7 @@ export const education = [
     date: 'Jun 2022',
     dateTime: '2022-06',
     href: 'https://www.bristol.ac.uk/',
+    detail: 'First Class Honours.',
   },
   {
     school: 'University of Bristol',
