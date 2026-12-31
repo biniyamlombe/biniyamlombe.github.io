@@ -1,3 +1,4 @@
+import { ArrowUp } from 'lucide-react';
 import { site } from '../data/site';
 import VisitCounter from './VisitCounter';
 
@@ -14,6 +15,11 @@ const Footer = () => {
           <VisitCounter />
           <a className="footer-email" href={`mailto:${site.email}`}>
             {site.email}
+          </a>
+          <span className="footer-rule" aria-hidden="true" />
+          <a className="back-to-top" href="#top">
+            <span>Top</span>
+            <ArrowUp size={13} strokeWidth={1.85} aria-hidden="true" />
           </a>
         </div>
       </div>

@@ -228,7 +228,6 @@ ol {
   position: sticky;
   top: 0;
   z-index: var(--z-header);
-  height: var(--header-h);
   background: var(--header-bg);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -251,7 +250,7 @@ ol {
 
 .header-inner {
   width: min(var(--shell), calc(100% - 2rem));
-  height: 100%;
+  height: var(--header-h);
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -292,18 +291,19 @@ ol {
   gap: 0.25rem;
 }
 
-@media (min-width: 720px) {
+@media (min-width: 780px) {
   .header-nav {
     display: flex;
   }
 }
 
 .header-nav a {
-  padding: 0.3rem 0.6rem;
+  padding: 0.3rem 0.52rem;
   border-radius: var(--radius-sm);
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 470;
   color: var(--text-muted);
+  white-space: nowrap;
   transition: color var(--duration-fast) ease, background-color var(--duration-fast) ease;
 }
 
@@ -316,6 +316,45 @@ ol {
 @media (hover: hover) and (pointer: fine) {
   .header-nav a:hover {
     color: var(--text);
+  }
+}
+
+/* Mobile Horizontal Section Jump Strip */
+.mobile-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  width: 100%;
+  padding: 0.4rem 1rem 0.5rem;
+  border-top: 1px solid var(--border);
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mobile-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-nav a {
+  flex-shrink: 0;
+  padding: 0.28rem 0.62rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 480;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.mobile-nav a.is-active {
+  color: var(--text);
+  font-weight: 580;
+  background: var(--surface-subtle);
+}
+
+@media (min-width: 780px) {
+  .mobile-nav {
+    display: none;
   }
 }
 
@@ -687,7 +726,13 @@ ol {
 
 /* Sections */
 .section {
-  scroll-margin-top: calc(var(--header-h) + 2rem);
+  scroll-margin-top: calc(var(--header-h) + 4.5rem);
+}
+
+@media (min-width: 780px) {
+  .section {
+    scroll-margin-top: calc(var(--header-h) + 2rem);
+  }
 }
 
 .section-head {
@@ -1642,17 +1687,53 @@ a.service-venue {
   }
 }
 
-/* Print */
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  transition: color var(--duration-fast) ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .back-to-top:hover {
+    color: var(--text);
+  }
+}
+
+/* Print / Save-as-PDF */
 @media print {
   .site-header,
+  .mobile-nav,
   .hero-actions,
   .visits,
-  .footer-rule {
+  .footer-rule,
+  .back-to-top {
     display: none;
   }
 
   body {
     background: #ffffff;
     color: #000000;
+  }
+
+  .page {
+    padding: 0.5rem 0;
+    gap: 2rem;
+  }
+
+  .news-scroll {
+    max-height: none;
+    overflow: visible;
+    padding-right: 0;
+  }
+
+  .work-card,
+  .ed-card,
+  .lead-card,
+  .tl-item,
+  .teach-row {
+    break-inside: avoid;
   }
 }

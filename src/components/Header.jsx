@@ -4,6 +4,7 @@ import ThemeSwitch from './ThemeSwitch';
 
 const NAV_LINKS = [
   { id: 'work', label: 'Work', href: '#work' },
+  { id: 'open-source', label: 'Open source', href: '#open-source' },
   { id: 'experience', label: 'Experience', href: '#experience' },
   { id: 'education', label: 'Education', href: '#education' },
   { id: 'leadership', label: 'Leadership', href: '#leadership' },
@@ -12,8 +13,8 @@ const NAV_LINKS = [
 ];
 
 /**
- * Quiet sticky top navigation bar with scroll-spy active section link
- * and a subtle GPU-accelerated reading-progress hairline.
+ * Quiet sticky top navigation bar with scroll-spy active section link,
+ * mobile horizontal jump strip, and GPU-accelerated reading-progress hairline.
  */
 const Header = () => {
   const [activeId, setActiveId] = useState('');
@@ -97,6 +98,20 @@ const Header = () => {
 
         <ThemeSwitch />
       </div>
+
+      <nav className="mobile-nav" aria-label="Mobile section navigation">
+        {NAV_LINKS.map((item) => (
+          <a
+            key={item.href}
+            href={item.href}
+            className={activeId === item.id ? 'is-active' : undefined}
+            aria-current={activeId === item.id ? 'true' : undefined}
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
+
       <div className="scroll-progress" ref={progressRef} aria-hidden="true" />
     </header>
   );
