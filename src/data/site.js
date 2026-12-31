@@ -567,3 +567,28 @@ export const service = [
     href: 'https://www.yura.yale.edu/yurc',
   },
 ];
+
+/**
+ * BEYOND WORK
+ *
+ * Hobbies, creative pursuits, and side projects outside engineering and research.
+ * An empty array omits the section.
+ */
+export const beyondWork = [
+  {
+    title: 'Radio Show Host',
+    place: 'Burst Radio · University of Bristol Student Radio',
+    location: 'Bristol, United Kingdom',
+    start: 'Feb 2019',
+    startDateTime: '2019-02',
+    end: 'Mar 2020',
+    endDateTime: '2020-03',
+    summary:
+      'Hosted a weekly African music and culture show on Burst Radio, blending curated playlists with live conversations.',
+    highlights: [
+      'Celebrated African musical and cultural heritage on University of Bristol student radio.',
+      'Facilitated discussions on pressing issues across Africa with guests and experts from diverse fields.',
+      'Collaborated with the production team to curate playlists, research topics, and run live broadcasts.',
+    ],
+  },
+];

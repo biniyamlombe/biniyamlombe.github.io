@@ -9,6 +9,7 @@ import News from './components/News';
 import Publications from './components/Publications';
 import Teaching from './components/Teaching';
 import Service from './components/Service';
+import BeyondWork from './components/BeyondWork';
 import Footer from './components/Footer';
 
 /**
@@ -32,6 +33,7 @@ function App() {
         <Publications />
         <Teaching />
         <Service />
+        <BeyondWork />
       </main>
       <Footer />
     </div>
