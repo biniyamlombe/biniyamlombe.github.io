@@ -455,6 +455,21 @@ export const experience = [
     ],
   },
   {
+    role: 'Electronics Design Engineer Intern',
+    organization: 'Fosera',
+    type: 'Internship',
+    location: 'Bahir Dar, Amhara Region, Ethiopia · On-site',
+    start: 'Aug 2022',
+    startDateTime: '2022-08',
+    end: 'Sep 2022',
+    endDateTime: '2022-09',
+    highlights: [
+      'Researched testing strategies for Fosera solar home systems and trained technicians on PCB design tools.',
+      'Designed a 7-port USB-Hub PCB using Altium Designer, from schematic capture through layout.',
+      'Contributed to maximizing product testing strategies and co-authored a company Waste Management Guide.',
+    ],
+  },
+  {
     role: 'Energy Service Intern',
     organization: 'Bristol City Council',
     type: 'Internship',
