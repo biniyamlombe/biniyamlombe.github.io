@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import Projects from './components/Projects';
 import Research from './components/Research';
 import Education from './components/Education';
+import Leadership from './components/Leadership';
 import News from './components/News';
 import Publications from './components/Publications';
 import Teaching from './components/Teaching';
@@ -24,6 +25,7 @@ function App() {
         <Projects />
         <Research />
         <Education />
+        <Leadership />
         <News />
         <Publications />
         <Teaching />

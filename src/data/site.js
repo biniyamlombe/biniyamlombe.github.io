@@ -414,6 +414,31 @@ export const news = [
 ];
 
 /**
+ * LEADERSHIP
+ *
+ * Founding, community, and organizational leadership. Newest first.
+ * An empty array omits the section.
+ */
+export const leadership = [
+  {
+    role: 'Founder & Executive Director',
+    organization: 'Albert Tutorial and Volunteerism Centre (ATVC)',
+    location: 'Nazareth (Adama), Ethiopia',
+    start: 'Sep 2012',
+    startDateTime: '2012-09',
+    end: 'Present',
+    current: true,
+    summary:
+      'Founded at age 15 to give students in my community the academic support they had no access to.',
+    highlights: [
+      'Grew a self-recruited volunteer effort into a structured program run by 55+ volunteer teachers.',
+      'Serve 300+ disadvantaged students a year with free tutoring, mentorship, and school supplies.',
+      'Raise funds every year to support 40+ students from low-income families.',
+    ],
+  },
+];
+
+/**
  * SERVICE
  *
  * Reviewing and other professional service. Newest first.
