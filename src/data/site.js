@@ -161,6 +161,7 @@ export const education = [
 export const projects = [
   {
     title: 'Beyond Chinchilla: Scaling Laws Break Down for Truly Low-Resource Languages',
+    domain: 'NLP · Scaling Laws',
     blurb:
       'With BABEL we trained language models from scratch for Amharic, Yiddish, and Tibetan. We fit a scaling law in the Chinchilla form on a grid of 75 runs for each language and corpus, and compared those models with Qwen2.5 after fine tuning.',
     stack: ['PyTorch'],
@@ -171,6 +172,7 @@ export const projects = [
   },
   {
     title: 'Evaluating Fairness and Robustness of Facial Recognition Systems Under Realistic Image Degradations',
+    domain: 'Vision · Fairness',
     blurb:
       'We benchmarked DeepFace models on LFW. We measured how blur, compression, noise, and brightness change verification accuracy and the gaps by race and gender.',
     stack: ['DeepFace'],
@@ -181,6 +183,7 @@ export const projects = [
   },
   {
     title: 'AMIST: Adaptive Multimodal Integration for Spatial Domain Identification in Spatial Transcriptomics',
+    domain: 'BioML · Multimodal',
     blurb:
       'AMIST integrates gene expression and H&E histology for spatial transcriptomics. We align the two with contrastive learning, then fine tune a masked graph autoencoder so the model can identify spatial niches in tissue.',
     stack: ['PyTorch'],
@@ -538,6 +541,11 @@ export const leadership = [
     current: true,
     summary:
       'Founded at age 15 to give students in my community the academic support they had no access to.',
+    stats: [
+      { value: '55+', label: 'Volunteer teachers' },
+      { value: '300+', label: 'Students / year' },
+      { value: '40+', label: 'Families funded / year' },
+    ],
     highlights: [
       'Grew a self-recruited volunteer effort into a structured program run by 55+ volunteer teachers.',
       'Serve 300+ disadvantaged students a year with free tutoring, mentorship, and school supplies.',
