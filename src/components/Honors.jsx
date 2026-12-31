@@ -33,7 +33,7 @@ const Honors = () => {
                 ) : (
                   <span className="service-venue">{item.title}</span>
                 )}
-                {item.issuer ? ` — ${item.issuer}` : ''}
+                {item.issuer ? `, ${item.issuer}` : ''}
               </p>
             </li>
           ))}

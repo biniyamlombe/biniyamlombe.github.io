@@ -29,7 +29,7 @@ const Service = () => {
                 ) : (
                   <span className="service-venue">{item.venue}</span>
                 )}
-                {` — ${item.role}.`}
+                {`, ${item.role.charAt(0).toLowerCase()}${item.role.slice(1)}.`}
               </p>
             </li>
           ))}
