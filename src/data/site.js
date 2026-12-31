@@ -459,6 +459,15 @@ export const news = [
     ],
   },
   {
+    date: 'Mar 2024',
+    dateTime: '2024-03',
+    parts: [
+      { text: 'Received a full-ride scholarship to pursue my M.S. in Computer Science at ' },
+      { text: 'Yale University', href: 'https://www.cs.yale.edu/' },
+      { text: '.' },
+    ],
+  },
+  {
     date: 'Feb 2024',
     dateTime: '2024-02',
     parts: [
