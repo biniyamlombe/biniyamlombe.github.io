@@ -150,7 +150,7 @@ export const education = [
 export const honors = [
   {
     title: 'Wade Scholarship ($50,000)',
-    issuer: 'Yale University',
+    issuer: 'Wade Institute of Technology',
     date: 'Apr 2024',
     dateTime: '2024-04',
     href: 'https://wadescholarship.org/',
