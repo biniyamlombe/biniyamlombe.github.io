@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 import { leadership } from '../data/site';
 
 /**
- * Leadership and community impact section.
+ * Leadership feature callout card with impact stats and highlights.
  * Edit entries in src/data/site.js (`leadership`).
  */
 const Leadership = () => {
@@ -17,10 +17,21 @@ const Leadership = () => {
         </div>
         <ul className="lead-list">
           {leadership.map((item) => (
-            <li key={`${item.organization}-${item.startDateTime}`} className="lead-card">
+            <li
+              key={`${item.organization}-${item.startDateTime}`}
+              className="lead-card is-feature"
+            >
               <div className="lead-top">
                 <div className="lead-titles">
-                  <h3 className="lead-role">{item.role}</h3>
+                  <div className="teach-top">
+                    <h3 className="lead-role">{item.role}</h3>
+                    {item.current && (
+                      <span className="present-badge">
+                        <span className="present-dot" aria-hidden="true" />
+                        Present
+                      </span>
+                    )}
+                  </div>
                   <p className="lead-org">
                     {item.href ? (
                       <a href={item.href} target="_blank" rel="noopener noreferrer">
@@ -46,12 +57,6 @@ const Leadership = () => {
                       </>
                     )}
                   </span>
-                  {item.current && (
-                    <span className="present-badge">
-                      <span className="present-dot" aria-hidden="true" />
-                      Present
-                    </span>
-                  )}
                 </div>
               </div>
 
@@ -63,6 +68,17 @@ const Leadership = () => {
               )}
 
               {item.summary && <p className="lead-summary">{item.summary}</p>}
+
+              {item.stats?.length > 0 && (
+                <dl className="stat-row">
+                  {item.stats.map((stat) => (
+                    <div key={stat.label} className="stat-item">
+                      <dt>{stat.label}</dt>
+                      <dd>{stat.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
 
               {item.highlights?.length > 0 && (
                 <ul className="lead-highlights">
