@@ -149,6 +149,12 @@ export const education = [
  */
 export const honors = [
   {
+    title: 'Google Cybersecurity Certificate',
+    issuer: 'Google',
+    date: 'Certificate',
+    href: 'https://www.credly.com/badges/4c843da1-c0d2-4d49-aa20-fbd07426bc24/linked_in_profile',
+  },
+  {
     title: 'Wade Scholarship ($50,000)',
     issuer: 'Wade Institute of Technology',
     date: 'Apr 2024',

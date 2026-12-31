@@ -12,14 +12,18 @@ const Honors = () => {
     <section className="section" id="honors" aria-labelledby="honors-heading">
       <Reveal>
         <div className="section-head">
-          <h2 id="honors-heading">Honors &amp; awards</h2>
+          <h2 id="honors-heading">Honors &amp; certifications</h2>
         </div>
         <ul className="service-list">
           {honors.map((item) => (
-            <li key={`${item.title}-${item.dateTime}`} className="service-item">
-              <time className="service-date" dateTime={item.dateTime}>
-                {item.date}
-              </time>
+            <li key={`${item.title}-${item.date}`} className="service-item">
+              {item.dateTime ? (
+                <time className="service-date" dateTime={item.dateTime}>
+                  {item.date}
+                </time>
+              ) : (
+                <span className="service-date">{item.date}</span>
+              )}
               <p className="service-body">
                 {item.href ? (
                   <a
