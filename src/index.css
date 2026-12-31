@@ -1000,43 +1000,49 @@ ol {
   color: var(--text-faint);
 }
 
-/* Teaching List */
-.teach-list {
+/* Teaching Card List */
+.teach-card-list {
   display: flex;
   flex-direction: column;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
 }
 
-.teach-item {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.25rem;
-  padding: 0.85rem 0;
+.teach-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+  padding: 0.95rem 1.2rem;
   border-bottom: 1px solid var(--border);
+  transition: background-color var(--duration-fast) ease;
 }
 
-.teach-item:first-child {
-  padding-top: 0.1rem;
-}
-
-.teach-item:last-child {
+.teach-row:last-child {
   border-bottom: none;
-  padding-bottom: 0;
 }
 
-@media (min-width: 640px) {
-  .teach-item {
-    grid-template-columns: 10.25rem minmax(0, 1fr);
-    gap: 1.25rem;
-    align-items: baseline;
+@media (hover: hover) and (pointer: fine) {
+  .teach-row:hover {
+    background: var(--bg);
   }
 }
 
-.teach-when {
-  font-size: 0.83rem;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  color: var(--text-faint);
-  white-space: nowrap;
+.teach-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  flex-wrap: wrap;
+}
+
+.teach-identity {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
 .teach-top {
@@ -1047,8 +1053,12 @@ ol {
 }
 
 .teach-code {
-  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  font-size: 0.96rem;
   font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--text);
   transition: color var(--duration-fast) ease;
 }
@@ -1062,30 +1072,40 @@ ol {
 .role-badge {
   display: inline-flex;
   align-items: center;
-  padding: 0.1rem 0.5rem;
+  padding: 0.12rem 0.52rem;
   border-radius: var(--radius-pill);
   background: var(--surface-subtle);
   border: 1px solid var(--border);
-  font-size: 0.74rem;
-  font-weight: 520;
+  font-size: 0.73rem;
+  font-weight: 530;
   color: var(--text-muted);
+}
+
+.role-badge.is-lead {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .teach-title {
-  margin-top: 0.18rem;
   font-size: 0.91rem;
+  line-height: 1.5;
   color: var(--text-muted);
 }
 
-.teach-titles {
-  margin-top: 0.3rem;
+.teach-chips {
+  margin-top: 0.25rem;
   display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
+  flex-wrap: wrap;
+  gap: 0.4rem;
 }
 
-.teach-titles li {
-  font-size: 0.89rem;
+.teach-chip {
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
   color: var(--text-muted);
 }
 
