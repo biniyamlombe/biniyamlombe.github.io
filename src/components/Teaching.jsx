@@ -14,48 +14,56 @@ const Teaching = () => {
   if (teaching.length === 0) return null;
 
   return (
-    <section className="section" aria-labelledby="teaching-heading">
+    <section className="section" id="teaching" aria-labelledby="teaching-heading">
       <Reveal>
-        <h2 id="teaching-heading">Teaching</h2>
+        <div className="section-head">
+          <h2 id="teaching-heading">Teaching</h2>
+        </div>
         <ul className="teach-list">
           {teaching.map((course) => {
             const names = courseNames(course);
             return (
               <li
                 key={`${course.code}-${course.term}`}
-                className={names.length > 1 ? 'has-stack' : undefined}
+                className={`teach-item${names.length > 1 ? ' has-stack' : ''}`}
               >
                 <span className="teach-when">
                   <time dateTime={course.dateTime}>{course.term}</time>
                   {course.until && (
                     <>
-                      {' to '}
+                      {' – '}
                       <time dateTime={course.untilDateTime}>{course.until}</time>
                     </>
                   )}
                 </span>
-                {course.href ? (
-                  <a
-                    className="teach-code"
-                    href={course.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {course.code}
-                  </a>
-                ) : (
-                  <span className="teach-code">{course.code}</span>
-                )}
-                {names.length > 1 ? (
-                  <ul className="teach-title teach-titles">
-                    {names.map((name) => (
-                      <li key={name}>{name}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  <span className="teach-title">{names[0]}</span>
-                )}
-                {course.role && <span className="teach-role">{course.role}</span>}
+
+                <div className="teach-main">
+                  <div className="teach-top">
+                    {course.href ? (
+                      <a
+                        className="teach-code"
+                        href={course.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {course.code}
+                      </a>
+                    ) : (
+                      <span className="teach-code">{course.code}</span>
+                    )}
+                    {course.role && <span className="role-badge">{course.role}</span>}
+                  </div>
+
+                  {names.length > 1 ? (
+                    <ul className="teach-titles">
+                      {names.map((name) => (
+                        <li key={name}>{name}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="teach-title">{names[0]}</p>
+                  )}
+                </div>
               </li>
             );
           })}

@@ -9,22 +9,31 @@ const Service = () => {
   if (service.length === 0) return null;
 
   return (
-    <section className="section" aria-labelledby="service-heading">
+    <section className="section" id="service" aria-labelledby="service-heading">
       <Reveal>
-        <h2 id="service-heading">Service</h2>
+        <div className="section-head">
+          <h2 id="service-heading">Service</h2>
+        </div>
         <ul className="service-list">
           {service.map((item) => (
-            <li key={`${item.venue}-${item.dateTime}-${item.role}`}>
-              <p>
-                <time dateTime={item.dateTime}>{item.date}</time>
+            <li key={`${item.venue}-${item.dateTime}-${item.role}`} className="service-item">
+              <time className="service-date" dateTime={item.dateTime}>
+                {item.date}
+              </time>
+              <p className="service-body">
                 {item.href ? (
-                  <a href={item.href} target="_blank" rel="noopener noreferrer">
+                  <a
+                    className="service-venue"
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     {item.venue}
                   </a>
                 ) : (
-                  item.venue
+                  <span className="service-venue">{item.venue}</span>
                 )}
-                {`, ${item.role.charAt(0).toLowerCase()}${item.role.slice(1)}.`}
+                {` — ${item.role}.`}
               </p>
             </li>
           ))}
