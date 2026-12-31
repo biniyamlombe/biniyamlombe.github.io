@@ -12,7 +12,12 @@ const News = () => {
           <h2 id="news-heading">News</h2>
           <span className="section-hint">Scroll to explore</span>
         </div>
-        <div className="news-scroll" tabIndex={0} aria-label="News updates">
+        <div
+          className="news-scroll"
+          role="region"
+          tabIndex={0}
+          aria-label="News updates"
+        >
           <ul className="news-feed">
             {news.map((item) => (
               <li key={item.date + item.parts[0].text} className="news-item">
