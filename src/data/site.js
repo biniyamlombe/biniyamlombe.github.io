@@ -421,6 +421,25 @@ export const news = [
  */
 export const experience = [
   {
+    role: 'Machine Learning Researcher',
+    organization: 'Yale University',
+    type: 'Full-time',
+    location: 'New Haven, CT · On-site',
+    start: 'Oct 2026',
+    startDateTime: '2026-10',
+    end: 'Present',
+    current: true,
+    href: 'https://www.yale.edu/',
+    highlights: [
+      'Support interdisciplinary research exploring how AI and machine learning can be applied to archaeological data, pattern discovery, and historical research.',
+      'Assist with data collection, cleaning, preprocessing, and organization to prepare archaeological datasets for computational analysis.',
+      'Develop, evaluate, and fine-tune AI/ML models for research applications involving archaeological and historical data.',
+      'Conduct literature reviews across artificial intelligence, machine learning, computer vision, archaeology, and related digital humanities research.',
+      'Analyze experimental findings and summarize relevant technical and scholarly research to support ongoing research directions.',
+      'Collaborate with a cross-disciplinary research team, contributing both technical AI/ML expertise and computational approaches to archaeological research.',
+    ],
+  },
+  {
     role: 'Investment Banking Extern',
     organization: 'iXperience',
     type: 'Internship',
@@ -433,6 +452,22 @@ export const experience = [
       'Completed a 6-week investment banking program, including a client project for Flying Tiger Capital.',
       'Built Excel financial models, including DCF valuation and scenario analysis.',
       'Valued AristAI and delivered pitch decks with recommendations.',
+    ],
+  },
+  {
+    role: 'Energy Service Intern',
+    organization: 'Bristol City Council',
+    type: 'Internship',
+    location: 'Bristol, England, UK · On-site',
+    start: 'Sep 2021',
+    startDateTime: '2021-09',
+    end: 'Oct 2021',
+    endDateTime: '2021-10',
+    highlights: [
+      "Conducted GIS-based site suitability analysis in ArcGIS to select 400+ residential sites across Bristol for lamppost EV charger installations, directly informing the city's capital deployment decisions for its decarbonization program.",
+      "Supported deployment of a 300kW Lithium-Ion battery storage system and EV charging infrastructure as part of Bristol's citywide clean-energy rollout.",
+      'Validated charger-to-grid connectivity and data integrity across a distributed hardware network through hands-on signal testing, confirming system readiness before operational turnover.',
+      'Collaborated cross-functionally with Engineering and Operations teams, carrying projects from data analysis through physical deployment and field validation.',
     ],
   },
 ];
