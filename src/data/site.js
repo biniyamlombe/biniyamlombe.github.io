@@ -41,9 +41,9 @@ export const site = {
   url: 'https://biniyamlombe.github.io/',
   // Search snippet. The link-preview blurb is `summary`.
   description:
-    'Biniyam Lombe, M.S. in Computer Science from Yale. Trustworthy machine learning, privacy, and security. Open to SWE / ML roles.',
+    'Biniyam Lombe, Machine Learning Researcher at Yale (M.S. CS). Trustworthy machine learning, privacy, and security. Open to SWE / ML roles.',
   summary:
-    'Trustworthy machine learning, privacy, and security. Open to SWE / ML roles.',
+    'Machine Learning Researcher at Yale (M.S. CS). Trustworthy ML, privacy, and security. Open to SWE / ML roles.',
   alumniOf: [
     { name: 'Yale University', url: 'https://www.cs.yale.edu/' },
     { name: 'University of Bristol', url: 'https://www.bristol.ac.uk/' },
@@ -397,6 +397,15 @@ export const publications = [];
  */
 export const news = [
   {
+    date: 'Oct 2026',
+    dateTime: '2026-10',
+    parts: [
+      { text: 'Joined ' },
+      { text: 'Yale University', href: 'https://www.yale.edu/' },
+      { text: ' as a Machine Learning Researcher.' },
+    ],
+  },
+  {
     date: 'Aug 2026',
     dateTime: '2026-08',
     parts: [
@@ -496,12 +505,10 @@ export const experience = [
     current: true,
     href: 'https://www.yale.edu/',
     highlights: [
-      'Support interdisciplinary research exploring how AI and machine learning can be applied to archaeological data, pattern discovery, and historical research.',
-      'Assist with data collection, cleaning, preprocessing, and organization to prepare archaeological datasets for computational analysis.',
-      'Develop, evaluate, and fine-tune AI/ML models for research applications involving archaeological and historical data.',
-      'Conduct literature reviews across artificial intelligence, machine learning, computer vision, archaeology, and related digital humanities research.',
-      'Analyze experimental findings and summarize relevant technical and scholarly research to support ongoing research directions.',
-      'Collaborate with a cross-disciplinary research team, contributing both technical AI/ML expertise and computational approaches to archaeological research.',
+      'Design, build, and evaluate machine learning pipelines for interdisciplinary research involving geospatial, visual, and historical domains.',
+      'Develop rigorous spatial validation, data-leakage auditing, and reproducible evaluation workflows.',
+      'Train and benchmark graph neural networks, deep tabular models, and foundation-model representations on GPU clusters.',
+      'Collaborate across technical and domain-research teams to translate modeling work into interpretable outputs and research manuscripts.',
     ],
   },
   {

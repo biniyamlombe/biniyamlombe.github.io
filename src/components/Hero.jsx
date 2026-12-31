@@ -80,16 +80,17 @@ const Hero = () => {
 
               <div className="hero-prose">
                 <p>
-                  I am a computer scientist. I recently completed an {site.degree} at{' '}
+                  I am a Machine Learning Researcher at{' '}
                   <a href={site.schoolHref} target="_blank" rel="noopener noreferrer">
                     {site.school}
                   </a>
-                  . I work on machine learning that is capable and trustworthy: models
-                  that understand language and vision while protecting the people whose
-                  data trains them.
+                  , where I recently completed my {site.degree}. I work on machine
+                  learning that is capable and trustworthy: building models and
+                  evaluation pipelines across language, vision, and geospatial domains
+                  while protecting the people whose data trains them.
                 </p>
                 <p>
-                  I am looking at software engineering and machine learning roles. The
+                  I am open to software engineering and machine learning roles. The
                   fastest way to reach me is by <a href={`mailto:${site.email}`}>email</a>.
                 </p>
               </div>
