@@ -129,7 +129,6 @@ export const education = [
     date: 'Jun 2022',
     dateTime: '2022-06',
     href: 'https://www.bristol.ac.uk/',
-    detail: 'First Class Honours.',
   },
   {
     school: 'University of Bristol',
@@ -465,9 +464,6 @@ export const news = [
       { text: 'Completed my B.Eng. in Electrical and Electronic Engineering at the ' },
       { text: 'University of Bristol', href: 'https://www.bristol.ac.uk/' },
       { text: '.' },
-    ],
-    notes: [
-      'First Class Honours.',
     ],
   },
   {
