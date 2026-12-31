@@ -6,8 +6,8 @@
 
     <!-- Tab icon: the profile photo. npm run headshot rewrites public/favicon.png. -->
     <link rel="icon" type="image/png" href="/favicon.png" sizes="192x192" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#161412" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
 
     <!--
       Title, description, Open Graph, Twitter, and JSON-LD are injected here
@@ -41,7 +41,7 @@
           var meta = document.createElement('meta');
           meta.name = 'theme-color';
           meta.setAttribute('data-override', '');
-          meta.content = theme === 'dark' ? '#161412' : '#ffffff';
+          meta.content = theme === 'dark' ? '#09090b' : '#fafafa';
           document.head.appendChild(meta);
         } catch (e) {}
       })();

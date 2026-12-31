@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Monitor, Moon, Sun } from 'lucide-react';
 
 /**
  * Light, Dark, or System. Light is the default. System follows the operating
@@ -7,9 +8,9 @@ import { useState } from 'react';
  */
 const STORAGE_KEY = 'theme';
 const OPTIONS = [
-  { value: 'light', label: 'Light' },
-  { value: 'dark', label: 'Dark' },
-  { value: 'system', label: 'System' },
+  { value: 'light', label: 'Light', Icon: Sun },
+  { value: 'dark', label: 'Dark', Icon: Moon },
+  { value: 'system', label: 'System', Icon: Monitor },
 ];
 
 const readTheme = () => {
@@ -27,7 +28,7 @@ const syncThemeColor = (theme) => {
   const meta = current ?? document.createElement('meta');
   meta.name = 'theme-color';
   meta.setAttribute('data-override', '');
-  meta.content = theme === 'dark' ? '#161412' : '#ffffff';
+  meta.content = theme === 'dark' ? '#09090b' : '#fafafa';
   if (!current) document.head.appendChild(meta);
 };
 
@@ -44,18 +45,22 @@ const ThemeSwitch = () => {
   return (
     <fieldset className="theme-switch">
       <legend className="sr-only">Color scheme</legend>
-      {OPTIONS.map((option) => (
-        <label key={option.value}>
-          <input
-            type="radio"
-            name="theme"
-            value={option.value}
-            checked={theme === option.value}
-            onChange={() => choose(option.value)}
-          />
-          {option.label}
-        </label>
-      ))}
+      {OPTIONS.map((option) => {
+        const Icon = option.Icon;
+        return (
+          <label key={option.value} title={option.label}>
+            <input
+              type="radio"
+              name="theme"
+              value={option.value}
+              checked={theme === option.value}
+              onChange={() => choose(option.value)}
+            />
+            <Icon size={14} strokeWidth={1.85} aria-hidden="true" />
+            <span className="sr-only">{option.label}</span>
+          </label>
+        );
+      })}
     </fieldset>
   );
 };
