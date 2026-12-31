@@ -275,6 +275,16 @@ export const teaching = [
     role: 'TA',
     href: 'https://www.addiscoder.com/',
   },
+  {
+    code: 'Addis Ababa University',
+    title: 'Fundamentals of Circuit Theory',
+    term: 'Jun 2021',
+    until: 'Aug 2021',
+    dateTime: '2021-06',
+    untilDateTime: '2021-08',
+    role: 'TA',
+    href: 'https://www.aau.edu.et/',
+  },
 ];
 
 /**
