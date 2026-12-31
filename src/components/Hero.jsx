@@ -51,16 +51,16 @@ const Hero = () => {
       <Reveal immediate>
         <div className="hero-grid">
           <div className="hero-copy">
-            <p className="status-line">
+            <p className="status-line hero-stagger" style={{ '--stagger': 0 }}>
               <span className="status-dot" aria-hidden="true" />
               <span>{site.availability}</span>
             </p>
 
-            <h1 id="hero-heading" className="hero-name">
+            <h1 id="hero-heading" className="hero-name hero-stagger" style={{ '--stagger': 1 }}>
               {site.name}
             </h1>
 
-            <p className="hero-sub">
+            <p className="hero-sub hero-stagger" style={{ '--stagger': 2 }}>
               <span>Machine Learning Researcher</span>
               <span className="sep" aria-hidden="true">/</span>
               <span>{site.role}</span>
@@ -76,7 +76,7 @@ const Hero = () => {
               </a>
             </p>
 
-            <div className="hero-prose">
+            <div className="hero-prose hero-stagger" style={{ '--stagger': 3 }}>
               <p>
                 I am a Machine Learning Researcher at{' '}
                 <a href={site.schoolHref} target="_blank" rel="noopener noreferrer">
@@ -93,7 +93,7 @@ const Hero = () => {
               </p>
             </div>
 
-            <div className="hero-actions">
+            <div className="hero-actions hero-stagger" style={{ '--stagger': 4 }}>
               {cvContact && (
                 <a
                   className="btn btn-primary"
@@ -112,17 +112,19 @@ const Hero = () => {
                 onClick={handleCopyEmail}
                 aria-live="polite"
               >
-                {copied ? (
-                  <>
-                    <Check size={15} strokeWidth={2} aria-hidden="true" />
-                    <span>Email copied</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy size={15} strokeWidth={1.8} aria-hidden="true" />
-                    <span>Copy email</span>
-                  </>
-                )}
+                <span key={copied ? 'copied' : 'copy'} className="btn-state">
+                  {copied ? (
+                    <>
+                      <Check size={15} strokeWidth={2} aria-hidden="true" />
+                      <span>Email copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy size={15} strokeWidth={1.8} aria-hidden="true" />
+                      <span>Copy email</span>
+                    </>
+                  )}
+                </span>
               </button>
 
               {coffeeContact && (
@@ -139,7 +141,7 @@ const Hero = () => {
             </div>
           </div>
 
-          <div className="hero-media">
+          <div className="hero-media hero-stagger" style={{ '--stagger': 2 }}>
             <picture className="hero-avatar">
               <source srcSet={publicFile('headshot.webp')} type="image/webp" />
               <img

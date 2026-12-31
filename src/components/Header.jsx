@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { publicFile, site } from '../data/site';
 import ThemeSwitch from './ThemeSwitch';
 
@@ -12,10 +12,12 @@ const NAV_LINKS = [
 ];
 
 /**
- * Quiet sticky top navigation bar with scroll-spy active section link.
+ * Quiet sticky top navigation bar with scroll-spy active section link
+ * and a subtle GPU-accelerated reading-progress hairline.
  */
 const Header = () => {
   const [activeId, setActiveId] = useState('');
+  const progressRef = useRef(null);
 
   useEffect(() => {
     const sections = NAV_LINKS.map((item) => document.getElementById(item.id)).filter(Boolean);
@@ -35,6 +37,32 @@ const Header = () => {
 
     sections.forEach((section) => observer.observe(section));
     return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const bar = progressRef.current;
+    if (!bar) return undefined;
+
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      bar.style.transform = `scaleX(${ratio})`;
+    };
+
+    const onScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    return () => {
+      if (frame) window.cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
   }, []);
 
   return (
@@ -69,6 +97,7 @@ const Header = () => {
 
         <ThemeSwitch />
       </div>
+      <div className="scroll-progress" ref={progressRef} aria-hidden="true" />
     </header>
   );
 };

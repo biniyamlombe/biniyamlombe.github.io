@@ -235,6 +235,20 @@ ol {
   border-bottom: 1px solid var(--border);
 }
 
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1.5px;
+  background: var(--text);
+  opacity: 0.45;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+  will-change: transform;
+}
+
 .header-inner {
   width: min(var(--shell), calc(100% - 2rem));
   height: 100%;
@@ -373,8 +387,48 @@ ol {
   }
 }
 
-/* Subtle Reveal */
+/* Subtle Reveal & Hero Stagger */
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes btn-swap {
+  from {
+    opacity: 0;
+    filter: blur(2px);
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1);
+  }
+}
+
+.btn-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .hero-stagger {
+    opacity: 0;
+    animation: hero-enter 320ms var(--ease-out) forwards;
+    animation-delay: calc(var(--stagger, 0) * 45ms);
+  }
+
+  .btn-state {
+    animation: btn-swap 180ms var(--ease-out);
+  }
+
   .reveal {
     opacity: 0;
     transform: translateY(6px);
