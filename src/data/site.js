@@ -157,7 +157,8 @@ export const honors = [
   {
     title: 'Google Cybersecurity Certificate',
     issuer: 'Google',
-    date: 'Certificate',
+    date: 'Jan 2026',
+    dateTime: '2026-01',
     href: 'https://www.credly.com/badges/4c843da1-c0d2-4d49-aa20-fbd07426bc24/linked_in_profile',
   },
   {
