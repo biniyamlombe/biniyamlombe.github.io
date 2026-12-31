@@ -149,6 +149,12 @@ export const education = [
  */
 export const honors = [
   {
+    title: 'Certificate of College Teaching Preparation (CIRTL Associate)',
+    issuer: 'Yale Poorvu Center for Teaching and Learning (40+ hours of pedagogy training and university teaching)',
+    date: 'Apr 2026',
+    dateTime: '2026-04',
+  },
+  {
     title: 'Google Cybersecurity Certificate',
     issuer: 'Google',
     date: 'Certificate',
