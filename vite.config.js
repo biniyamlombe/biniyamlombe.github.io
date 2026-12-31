@@ -105,25 +105,25 @@ function siteMeta() {
 
   const cardPng = () => {
     const headshot = fileURLToPath(new URL('./public/headshot.jpg', import.meta.url));
-    const newsreader = fileURLToPath(new URL('./assets/fonts/Newsreader.ttf', import.meta.url));
     const outfit = fileURLToPath(new URL('./assets/fonts/Outfit.ttf', import.meta.url));
     const lines = wrapLines(site.summary, 42);
     const summary = lines.map((line, index) => (
-      `<text x="688" y="${400 + index * 40}" fill="#171615" font-family="Outfit" font-size="26">${escapeHtml(line)}</text>`
+      `<text x="688" y="${376 + index * 38}" fill="#52525b" font-family="Outfit" font-size="25">${escapeHtml(line)}</text>`
     )).join('\n');
     const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f7f4f0"/>
+  <rect width="1200" height="630" fill="#ffffff"/>
   <image href="${escapeHtml(headshot)}" x="0" y="0" width="630" height="630" preserveAspectRatio="xMidYMid slice"/>
-  <rect x="630" width="8" height="630" fill="#9b3d32"/>
-  <text x="688" y="250" fill="#171615" font-family="Newsreader" font-size="64" font-weight="600">${escapeHtml(site.name)}</text>
-  <text x="688" y="312" fill="#5c5853" font-family="Outfit" font-size="28">${escapeHtml(site.role)}</text>
+  <rect x="630" width="2" height="630" fill="#e4e4e7"/>
+  <text x="688" y="236" fill="#111113" font-family="Outfit" font-size="60" font-weight="600">${escapeHtml(site.name)}</text>
+  <text x="688" y="294" fill="#1d4ed8" font-family="Outfit" font-size="26" font-weight="500">Machine Learning Researcher · ${escapeHtml(site.role)}</text>
   ${summary}
+  <text x="688" y="556" fill="#63636e" font-family="Outfit" font-size="20">biniyamlombe.github.io</text>
 </svg>`;
     return new Resvg(svg, {
       fitTo: { mode: 'width', value: 1200 },
       font: {
-        fontFiles: [newsreader, outfit],
+        fontFiles: [outfit],
         loadSystemFonts: false,
       },
     }).render().asPng();

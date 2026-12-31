@@ -1,6 +1,6 @@
 # Biniyam Lombe
 
-Academic homepage for PhD and SWE / ML applications. M.S. CS, Yale.
+Personal portfolio for SWE & ML roles. Machine Learning Researcher at Yale (M.S. CS).
 
 **[Live site](https://biniyamlombe.github.io/)**
 
@@ -17,9 +17,9 @@ Open [http://localhost:5173](http://localhost:5173). That port is fixed; stop an
 
 Most copy lives in [`src/data/site.js`](src/data/site.js). Save the file and the page reloads.
 
-- **Name, links, interests, news, education, papers, selected work, teaching:** [`src/data/site.js`](src/data/site.js)
-- **About:** [`src/components/Hero.jsx`](src/components/Hero.jsx)
-- **Colors and layout:** [`src/index.css`](src/index.css). The page starts white. Light, Dark, and System sit at the top right. System follows the operating system, and the choice is saved in the browser.
+- **Name, links, selected work, open source, experience, interests, education, honors, leadership, news, teaching, service, beyond work:** [`src/data/site.js`](src/data/site.js)
+- **About & CTAs:** [`src/components/Hero.jsx`](src/components/Hero.jsx)
+- **Colors and layout:** [`src/index.css`](src/index.css). Pure white light mode and obsidian dark mode, with Light, Dark, and System in the sticky top bar. System follows the OS, and the choice is saved in the browser.
 - **Tab title, search description, link previews:** [`src/data/site.js`](src/data/site.js) (`description`, `summary`, `url`, `alumniOf`, `knowsAbout`, and the profile links). [`index.html`](index.html) only marks where Vite injects them.
 - **Photo:** see below
 - **Resume:** see below
@@ -63,4 +63,4 @@ Pushes to `main` go live on GitHub Pages. The visit count is shared across brows
 
 ## Stack
 
-React, Vite, and CSS. [Newsreader](https://fontsource.org/fonts/newsreader) and [Outfit](https://fontsource.org/fonts/outfit) via Fontsource, and Lucide for icons. The production build preloads the three latin files an English page actually uses. Scroll-in fades are ~40 lines of `IntersectionObserver` in [`src/components/Reveal.jsx`](src/components/Reveal.jsx) plus a `.reveal` rule in the CSS — no animation library. The grain overlay is omitted when the reader asks for reduced motion, and in dark mode.
+React, Vite, and CSS. [Outfit](https://fontsource.org/fonts/outfit) via Fontsource, and Lucide for icons. Scroll-in fades use a lightweight `IntersectionObserver` in [`src/components/Reveal.jsx`](src/components/Reveal.jsx) with full `prefers-reduced-motion` support.
