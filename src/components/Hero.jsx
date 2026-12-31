@@ -21,8 +21,8 @@ const SOCIAL_ICONS = {
 };
 
 /**
- * Hero section: portrait, identity, live availability pill, intro copy,
- * prominent CTAs (Resume, Copy Email, Coffee chat), and profile links.
+ * Asymmetric editorial hero: bold identity, status pill, bio, prominent CTAs
+ * (Resume, Copy Email, Coffee chat), profile links, and framed portrait.
  */
 const Hero = () => {
   const [copied, setCopied] = useState(false);
@@ -50,20 +50,8 @@ const Hero = () => {
   return (
     <section className="hero" id="about" aria-labelledby="hero-heading">
       <Reveal immediate>
-        <div className="hero-top">
-          <picture className="hero-avatar">
-            <source srcSet={publicFile('headshot.webp')} type="image/webp" />
-            <img
-              src={publicFile('headshot.jpg')}
-              alt={`${site.name}, ${site.role}`}
-              width="640"
-              height="640"
-              fetchPriority="high"
-              decoding="async"
-            />
-          </picture>
-
-          <div className="hero-identity">
+        <div className="hero-grid">
+          <div className="hero-copy">
             <div className="status-pill">
               <span className="status-dot" aria-hidden="true" />
               <span>{site.availability}</span>
@@ -86,68 +74,82 @@ const Hero = () => {
                 {site.location}
               </a>
             </p>
+
+            <div className="hero-prose">
+              <p>
+                I am a computer scientist. I recently completed an {site.degree} at{' '}
+                <a href={site.schoolHref} target="_blank" rel="noopener noreferrer">
+                  {site.school}
+                </a>
+                . I work on machine learning that is capable and trustworthy: models that
+                understand language and vision while protecting the people whose data
+                trains them.
+              </p>
+              <p>
+                I am looking at software engineering and machine learning roles. The
+                fastest way to reach me is by <a href={`mailto:${site.email}`}>email</a>.
+              </p>
+            </div>
+
+            <div className="hero-actions">
+              {cvContact && (
+                <a
+                  className="btn btn-primary"
+                  href={cvContact.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <FileText size={15} strokeWidth={1.8} aria-hidden="true" />
+                  <span>Resume / CV</span>
+                </a>
+              )}
+
+              <button
+                type="button"
+                className={`btn btn-secondary${copied ? ' is-copied' : ''}`}
+                onClick={handleCopyEmail}
+                aria-live="polite"
+              >
+                {copied ? (
+                  <>
+                    <Check size={15} strokeWidth={2} aria-hidden="true" />
+                    <span>Email copied</span>
+                  </>
+                ) : (
+                  <>
+                    <Copy size={15} strokeWidth={1.8} aria-hidden="true" />
+                    <span>Copy email</span>
+                  </>
+                )}
+              </button>
+
+              {coffeeContact && (
+                <a
+                  className="btn btn-secondary"
+                  href={coffeeContact.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Coffee size={15} strokeWidth={1.8} aria-hidden="true" />
+                  <span>Coffee chat</span>
+                </a>
+              )}
+            </div>
           </div>
-        </div>
 
-        <div className="hero-prose">
-          <p>
-            I am a computer scientist. I recently completed an {site.degree} at{' '}
-            <a href={site.schoolHref} target="_blank" rel="noopener noreferrer">
-              {site.school}
-            </a>
-            . I work on machine learning that is capable and trustworthy: models that
-            understand language and vision while protecting the people whose data trains
-            them.
-          </p>
-          <p>
-            I am looking at software engineering and machine learning roles. The fastest
-            way to reach me is by <a href={`mailto:${site.email}`}>email</a>.
-          </p>
-        </div>
-
-        <div className="hero-actions">
-          {cvContact && (
-            <a
-              className="btn btn-primary"
-              href={cvContact.href}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <FileText size={15} strokeWidth={1.8} aria-hidden="true" />
-              <span>Resume / CV</span>
-            </a>
-          )}
-
-          <button
-            type="button"
-            className={`btn btn-secondary${copied ? ' is-copied' : ''}`}
-            onClick={handleCopyEmail}
-            aria-live="polite"
-          >
-            {copied ? (
-              <>
-                <Check size={15} strokeWidth={2} aria-hidden="true" />
-                <span>Email copied</span>
-              </>
-            ) : (
-              <>
-                <Copy size={15} strokeWidth={1.8} aria-hidden="true" />
-                <span>Copy email</span>
-              </>
-            )}
-          </button>
-
-          {coffeeContact && (
-            <a
-              className="btn btn-secondary"
-              href={coffeeContact.href}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Coffee size={15} strokeWidth={1.8} aria-hidden="true" />
-              <span>Coffee chat</span>
-            </a>
-          )}
+          <div className="hero-media">
+            <picture className="hero-avatar">
+              <source srcSet={publicFile('headshot.webp')} type="image/webp" />
+              <img
+                src={publicFile('headshot.jpg')}
+                alt={`${site.name}, ${site.role}`}
+                width="640"
+                height="640"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </picture>
+          </div>
         </div>
 
         <nav className="social-row" aria-label="Profiles">
