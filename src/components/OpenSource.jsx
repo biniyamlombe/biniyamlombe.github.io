@@ -1,4 +1,4 @@
-import { ArrowUpRight, GitMerge, GitPullRequest } from 'lucide-react';
+import { ArrowUpRight, GitMerge } from 'lucide-react';
 import Reveal from './Reveal';
 import { openSource } from '../data/site';
 
@@ -21,9 +21,6 @@ const OpenSource = () => {
               <div className="lead-top">
                 <div className="lead-titles">
                   <div className="teach-top">
-                    <span className="icon-chip" aria-hidden="true">
-                      <GitPullRequest size={14} strokeWidth={1.85} />
-                    </span>
                     <h3 className="lead-role">{item.role}</h3>
                   </div>
                   <p className="lead-org">

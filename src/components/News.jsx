@@ -10,7 +10,6 @@ const News = () => {
       <Reveal>
         <div className="section-head">
           <h2 id="news-heading">News</h2>
-          <span className="section-hint">Scroll to explore</span>
         </div>
         <div
           className="news-scroll"

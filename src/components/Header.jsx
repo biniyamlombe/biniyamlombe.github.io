@@ -12,7 +12,7 @@ const NAV_LINKS = [
 ];
 
 /**
- * Floating glass pill navbar with scroll-spy active section highlighting.
+ * Quiet sticky top navigation bar with scroll-spy active section link.
  */
 const Header = () => {
   const [activeId, setActiveId] = useState('');
@@ -39,15 +39,15 @@ const Header = () => {
 
   return (
     <header className="site-header">
-      <div className="header-pill">
+      <div className="header-inner">
         <a className="brand" href="#top" aria-label={`${site.name}, back to top`}>
           <picture className="brand-avatar">
             <source srcSet={publicFile('headshot.webp')} type="image/webp" />
             <img
               src={publicFile('headshot.jpg')}
               alt=""
-              width="32"
-              height="32"
+              width="28"
+              height="28"
               decoding="async"
             />
           </picture>

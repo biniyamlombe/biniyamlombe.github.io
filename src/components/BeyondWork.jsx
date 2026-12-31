@@ -1,4 +1,4 @@
-import { MapPin, Radio } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import Reveal from './Reveal';
 import { beyondWork } from '../data/site';
 
@@ -17,9 +17,6 @@ const BeyondWork = () => {
               <div className="lead-top">
                 <div className="lead-titles">
                   <div className="teach-top">
-                    <span className="icon-chip" aria-hidden="true">
-                      <Radio size={14} strokeWidth={1.85} />
-                    </span>
                     <h3 className="lead-role">{item.title}</h3>
                   </div>
                   <p className="lead-org">{item.place}</p>

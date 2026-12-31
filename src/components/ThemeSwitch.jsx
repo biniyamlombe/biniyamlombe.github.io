@@ -23,7 +23,7 @@ const syncThemeColor = (theme) => {
   const meta = current ?? document.createElement('meta');
   meta.name = 'theme-color';
   meta.setAttribute('data-override', '');
-  meta.content = theme === 'dark' ? '#0b0f19' : '#f8f9fb';
+  meta.content = theme === 'dark' ? '#0a0a0b' : '#ffffff';
   if (!current) document.head.appendChild(meta);
 };
 
