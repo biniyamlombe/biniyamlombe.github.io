@@ -14,11 +14,12 @@ const NAV_LINKS = [
 
 /**
  * Quiet sticky top navigation bar with scroll-spy active section link,
- * mobile horizontal jump strip, and GPU-accelerated reading-progress hairline.
+ * auto-centering mobile jump strip, ⌘K trigger, and reading-progress hairline.
  */
-const Header = () => {
+const Header = ({ onOpenCommand }) => {
   const [activeId, setActiveId] = useState('');
   const progressRef = useRef(null);
+  const mobileNavRef = useRef(null);
 
   useEffect(() => {
     const sections = NAV_LINKS.map((item) => document.getElementById(item.id)).filter(Boolean);
@@ -39,6 +40,18 @@ const Header = () => {
     sections.forEach((section) => observer.observe(section));
     return () => observer.disconnect();
   }, []);
+
+  useEffect(() => {
+    if (!activeId || !mobileNavRef.current) return;
+    const activeLink = mobileNavRef.current.querySelector(`a[href="#${activeId}"]`);
+    if (!activeLink) return;
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    activeLink.scrollIntoView({
+      inline: 'center',
+      block: 'nearest',
+      behavior: reduced ? 'auto' : 'smooth',
+    });
+  }, [activeId]);
 
   useEffect(() => {
     const bar = progressRef.current;
@@ -96,10 +109,27 @@ const Header = () => {
           ))}
         </nav>
 
-        <ThemeSwitch />
+        <div className="header-controls">
+          {onOpenCommand && (
+            <button
+              type="button"
+              className="cmd-trigger"
+              onClick={onOpenCommand}
+              aria-label="Open quick navigation menu (Command K)"
+              title="Quick navigation (⌘K)"
+            >
+              <kbd>⌘K</kbd>
+            </button>
+          )}
+          <ThemeSwitch />
+        </div>
       </div>
 
-      <nav className="mobile-nav" aria-label="Mobile section navigation">
+      <nav
+        className="mobile-nav"
+        ref={mobileNavRef}
+        aria-label="Mobile section navigation"
+      >
         {NAV_LINKS.map((item) => (
           <a
             key={item.href}

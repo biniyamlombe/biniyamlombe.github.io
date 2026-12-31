@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Monitor, Moon, Sun } from 'lucide-react';
 
 const STORAGE_KEY = 'theme';
@@ -29,6 +29,14 @@ const syncThemeColor = (theme) => {
 
 const ThemeSwitch = () => {
   const [theme, setTheme] = useState(readTheme);
+
+  useEffect(() => {
+    const sync = (e) => {
+      if (e.detail) setTheme(e.detail);
+    };
+    window.addEventListener('portfolio-theme-change', sync);
+    return () => window.removeEventListener('portfolio-theme-change', sync);
+  }, []);
 
   const choose = (next) => {
     setTheme(next);
