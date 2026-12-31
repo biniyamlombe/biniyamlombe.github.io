@@ -497,12 +497,16 @@ ol {
   align-items: center;
   gap: 0.25rem;
   color: var(--text-muted);
-  transition: color var(--duration-fast) ease;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .location-link:hover {
-    color: var(--text);
+    color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -520,12 +524,12 @@ ol {
 .hero-prose a,
 .news-body a,
 .pub-list a {
-  color: var(--text);
-  font-weight: 500;
+  color: var(--link);
+  font-weight: 520;
   text-decoration: underline;
-  text-decoration-color: var(--border-strong);
+  text-decoration-color: var(--link-underline);
   text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
+  text-decoration-thickness: 1.5px;
   transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
 }
 
@@ -534,7 +538,7 @@ ol {
   .news-body a:hover,
   .pub-list a:hover {
     color: var(--link);
-    text-decoration-color: var(--link-underline);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -786,15 +790,19 @@ ol {
   display: inline-flex;
   align-items: center;
   gap: 0.18rem;
-  font-size: 0.82rem;
-  font-weight: 520;
-  color: var(--text-muted);
-  transition: color var(--duration-fast) ease;
+  font-size: 0.84rem;
+  font-weight: 540;
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .work-link-pill:hover {
     color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -894,12 +902,17 @@ ol {
 }
 
 .tl-org a {
-  transition: color var(--duration-fast) ease;
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .tl-org a:hover {
     color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -995,12 +1008,19 @@ ol {
   font-weight: 620;
   letter-spacing: -0.015em;
   color: var(--text);
-  transition: color var(--duration-fast) ease;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
+}
+
+a.ed-school {
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
 }
 
 @media (hover: hover) and (pointer: fine) {
   a.ed-school:hover {
     color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -1070,12 +1090,17 @@ ol {
 }
 
 .lead-org a {
-  transition: color var(--duration-fast) ease;
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .lead-org a:hover {
     color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -1362,12 +1387,20 @@ ol {
   font-weight: 610;
   letter-spacing: -0.012em;
   color: var(--text);
-  transition: color var(--duration-fast) ease;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
+}
+
+a.teach-code {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
 }
 
 @media (hover: hover) and (pointer: fine) {
   a.teach-code:hover {
     color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -1455,12 +1488,20 @@ ol {
 .service-venue {
   font-weight: 600;
   color: var(--text);
-  transition: color var(--duration-fast) ease;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
+}
+
+a.service-venue {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
 }
 
 @media (hover: hover) and (pointer: fine) {
   a.service-venue:hover {
     color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
@@ -1533,13 +1574,17 @@ ol {
 }
 
 .footer-email {
-  color: var(--text-muted);
-  transition: color var(--duration-fast) ease;
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-underline-offset: 3px;
+  transition: color var(--duration-fast) ease, text-decoration-color var(--duration-fast) ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .footer-email:hover {
-    color: var(--text);
+    color: var(--link);
+    text-decoration-color: var(--link);
   }
 }
 
