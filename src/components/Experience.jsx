@@ -1,61 +1,31 @@
-import { useState } from 'react';
-import { ChevronDown, MapPin } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import Reveal from './Reveal';
 import { experience } from '../data/site';
 
 /**
- * Clean vertical timeline for Experience.
- * The newest/current role starts expanded; earlier roles expand on click
- * so the section stays scannable without losing any detail.
+ * Vertical timeline for Experience with all role details visible.
  */
 const Experience = () => {
-  const [openSet, setOpenSet] = useState(() => new Set([0]));
-
   if (experience.length === 0) return null;
-
-  const allOpen = openSet.size === experience.length;
-
-  const toggleIndex = (idx) => {
-    setOpenSet((prev) => {
-      const next = new Set(prev);
-      if (next.has(idx)) next.delete(idx);
-      else next.add(idx);
-      return next;
-    });
-  };
-
-  const toggleAll = () => {
-    if (allOpen) {
-      setOpenSet(new Set([0]));
-    } else {
-      setOpenSet(new Set(experience.map((_, i) => i)));
-    }
-  };
 
   return (
     <section className="section" id="experience" aria-labelledby="experience-heading">
       <Reveal>
         <div className="section-head">
           <h2 id="experience-heading">Experience</h2>
-          {experience.length > 1 && (
-            <button type="button" className="section-toggle" onClick={toggleAll}>
-              {allOpen ? 'Collapse past roles' : 'Expand all'}
-            </button>
-          )}
         </div>
 
         <ol className="timeline">
-          {experience.map((item, idx) => {
-            const isOpen = openSet.has(idx);
+          {experience.map((item) => {
             const hasDetails = Boolean(item.summary || item.highlights?.length);
             return (
               <li
                 key={`${item.organization}-${item.startDateTime}`}
-                className={`tl-item${item.current ? ' is-current' : ''}${isOpen ? ' is-open' : ''}`}
+                className={`tl-item${item.current ? ' is-current' : ''}`}
               >
                 <span className="tl-dot" aria-hidden="true" />
 
-                <div className="tl-content">
+                <div className="tl-card">
                   <div className="tl-header">
                     <div className="tl-main">
                       <div className="tl-title-row">
@@ -81,7 +51,7 @@ const Experience = () => {
                         </span>
                         {item.location && (
                           <>
-                            <span className="sep" aria-hidden="true">/</span>
+                            <span className="sep" aria-hidden="true">·</span>
                             <span className="tl-loc">
                               <MapPin size={12} strokeWidth={1.75} aria-hidden="true" />
                               {item.location}
@@ -105,22 +75,10 @@ const Experience = () => {
                           </>
                         )}
                       </span>
-
-                      {hasDetails && (
-                        <button
-                          type="button"
-                          className="tl-expand-btn"
-                          onClick={() => toggleIndex(idx)}
-                          aria-expanded={isOpen}
-                          aria-label={`${isOpen ? 'Hide' : 'Show'} details for ${item.role} at ${item.organization}`}
-                        >
-                          <ChevronDown size={15} strokeWidth={1.85} aria-hidden="true" />
-                        </button>
-                      )}
                     </div>
                   </div>
 
-                  {hasDetails && isOpen && (
+                  {hasDetails && (
                     <div className="tl-details">
                       {item.summary && <p className="lead-summary">{item.summary}</p>}
                       {item.highlights?.length > 0 && (
