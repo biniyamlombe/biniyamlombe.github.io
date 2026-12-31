@@ -35,15 +35,15 @@ export const site = {
   email: 'biniyam.lombe@yale.edu',
   location: 'New Haven, CT',
   mapsUrl: 'https://maps.app.goo.gl/WSAzsdBWbeH9uUxF9',
-  availability: 'Open to PhD and SWE / ML roles',
+  availability: 'Open to SWE / ML roles',
   schoolHref: 'https://www.cs.yale.edu/',
   // Public site origin. Also update public/robots.txt and public/sitemap.xml if this changes.
   url: 'https://biniyamlombe.github.io/',
   // Search snippet. The link-preview blurb is `summary`.
   description:
-    'Biniyam Lombe, M.S. in Computer Science from Yale. Trustworthy machine learning, privacy, and security. Open to PhD programs for Fall 2027 and SWE / ML roles.',
+    'Biniyam Lombe, M.S. in Computer Science from Yale. Trustworthy machine learning, privacy, and security. Open to SWE / ML roles.',
   summary:
-    'Trustworthy machine learning, privacy, and security. Open to PhD programs for Fall 2027 and SWE / ML roles.',
+    'Trustworthy machine learning, privacy, and security. Open to SWE / ML roles.',
   alumniOf: [
     { name: 'Yale University', url: 'https://www.cs.yale.edu/' },
     { name: 'University of Bristol', url: 'https://www.bristol.ac.uk/' },
@@ -332,7 +332,7 @@ export const news = [
     date: 'Aug 2026',
     dateTime: '2026-08',
     parts: [
-      { text: 'Applying to CS PhD programs for Fall 2027 and to SWE / ML roles. Happy to talk about trustworthy ML, privacy, and security.' },
+      { text: 'Open to SWE / ML roles. Happy to talk about trustworthy ML, privacy, and security.' },
     ],
     notes: [
       'Interests: language models, vision, differential privacy, and adversarial robustness.',
