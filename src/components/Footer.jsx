@@ -1,9 +1,6 @@
 import { site } from '../data/site';
 import VisitCounter from './VisitCounter';
 
-/**
- * Minimal top-bordered footer with copyright and shared visit counter.
- */
 const Footer = () => {
   return (
     <footer className="site-footer">

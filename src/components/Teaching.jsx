@@ -2,10 +2,6 @@ import { ArrowUpRight } from 'lucide-react';
 import Reveal from './Reveal';
 import { teaching } from '../data/site';
 
-/**
- * Teaching list. Add or reorder courses in src/data/site.js (`teaching`).
- * Keep newest terms first in that array.
- */
 function courseNames(course) {
   if (Array.isArray(course.titles) && course.titles.length > 0) return course.titles;
   return course.title ? [course.title] : [];
@@ -40,7 +36,7 @@ const Teaching = () => {
                         rel="noopener noreferrer"
                       >
                         <span>{course.code}</span>
-                        <ArrowUpRight size={14} strokeWidth={1.8} aria-hidden="true" />
+                        <ArrowUpRight size={14} strokeWidth={1.85} aria-hidden="true" />
                       </a>
                     ) : (
                       <span className="teach-code">{course.code}</span>

@@ -1,10 +1,6 @@
 import Reveal from './Reveal';
 import { service } from '../data/site';
 
-/**
- * Service list. Add reviewing and other service in src/data/site.js (`service`).
- * Keep newest first. An empty array renders nothing.
- */
 const Service = () => {
   if (service.length === 0) return null;
 

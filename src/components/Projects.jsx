@@ -3,8 +3,7 @@ import Reveal from './Reveal';
 import { projects } from '../data/site';
 
 /**
- * Selected work featured bento grid: first project spans full width as the
- * featured card; subsequent projects sit in a balanced 2-column grid.
+ * Selected work featured bento grid.
  */
 const Projects = () => {
   if (projects.length === 0) return null;
@@ -34,13 +33,13 @@ const Projects = () => {
                         <a
                           key={link.label}
                           href={link.href}
-                          className="work-link"
+                          className="work-link-pill"
                           aria-label={`${link.label}, ${project.title}`}
                           target={link.href.startsWith('http') ? '_blank' : undefined}
                           rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                         >
                           {link.label}
-                          <ArrowUpRight size={13} strokeWidth={1.85} aria-hidden="true" />
+                          <ArrowUpRight size={13} strokeWidth={1.9} aria-hidden="true" />
                         </a>
                       ))}
                     </div>
@@ -59,7 +58,7 @@ const Projects = () => {
                       <ArrowUpRight
                         className="work-arrow"
                         size={16}
-                        strokeWidth={1.8}
+                        strokeWidth={1.85}
                         aria-hidden="true"
                       />
                     )}

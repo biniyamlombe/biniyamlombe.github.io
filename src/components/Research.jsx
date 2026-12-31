@@ -2,8 +2,7 @@ import Reveal from './Reveal';
 import { interestsCopy, site } from '../data/site';
 
 /**
- * Interests section: asymmetric 2-column split pairing narrative prose
- * with scannable focus areas from site.knowsAbout.
+ * Interests 2-column split with scannable focus chips.
  */
 const Research = () => {
   return (

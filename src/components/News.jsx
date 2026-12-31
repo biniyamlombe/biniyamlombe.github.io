@@ -2,8 +2,7 @@ import Reveal from './Reveal';
 import { news } from '../data/site';
 
 /**
- * Scrollable News timeline. Add or reorder items in src/data/site.js (`news`),
- * newest first.
+ * Scrollable News feed (never folded).
  */
 const News = () => {
   return (
@@ -11,6 +10,7 @@ const News = () => {
       <Reveal>
         <div className="section-head">
           <h2 id="news-heading">News</h2>
+          <span className="section-hint">Scroll to explore</span>
         </div>
         <div className="news-scroll" tabIndex={0} aria-label="News updates">
           <ul className="news-feed">

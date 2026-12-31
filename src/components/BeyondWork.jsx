@@ -2,10 +2,6 @@ import { MapPin, Radio } from 'lucide-react';
 import Reveal from './Reveal';
 import { beyondWork } from '../data/site';
 
-/**
- * Beyond work section for hobbies and creative pursuits.
- * Edit entries in src/data/site.js (`beyondWork`).
- */
 const BeyondWork = () => {
   if (beyondWork.length === 0) return null;
 
@@ -21,7 +17,9 @@ const BeyondWork = () => {
               <div className="lead-top">
                 <div className="lead-titles">
                   <div className="teach-top">
-                    <Radio size={15} strokeWidth={1.8} aria-hidden="true" />
+                    <span className="icon-chip" aria-hidden="true">
+                      <Radio size={14} strokeWidth={1.85} />
+                    </span>
                     <h3 className="lead-role">{item.title}</h3>
                   </div>
                   <p className="lead-org">{item.place}</p>

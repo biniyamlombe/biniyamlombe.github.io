@@ -3,8 +3,7 @@ import Reveal from './Reveal';
 import { leadership } from '../data/site';
 
 /**
- * Leadership feature callout card with impact stats and highlights.
- * Edit entries in src/data/site.js (`leadership`).
+ * Leadership signature feature highlight with impact stats.
  */
 const Leadership = () => {
   if (leadership.length === 0) return null;

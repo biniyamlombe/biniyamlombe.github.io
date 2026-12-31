@@ -1,11 +1,6 @@
 import { useState } from 'react';
 import { Monitor, Moon, Sun } from 'lucide-react';
 
-/**
- * Light, Dark, or System. Light is the default. System follows the operating
- * system. The storage key matches the inline script in index.html, which
- * applies a saved choice before paint.
- */
 const STORAGE_KEY = 'theme';
 const OPTIONS = [
   { value: 'light', label: 'Light', Icon: Sun },
@@ -28,7 +23,7 @@ const syncThemeColor = (theme) => {
   const meta = current ?? document.createElement('meta');
   meta.name = 'theme-color';
   meta.setAttribute('data-override', '');
-  meta.content = theme === 'dark' ? '#09090b' : '#fafafa';
+  meta.content = theme === 'dark' ? '#0b0f19' : '#f8f9fb';
   if (!current) document.head.appendChild(meta);
 };
 

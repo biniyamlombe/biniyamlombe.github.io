@@ -3,8 +3,7 @@ import Reveal from './Reveal';
 import { education } from '../data/site';
 
 /**
- * Education bento grid. Add or reorder degrees in src/data/site.js (`education`).
- * Keep newest first. An empty array renders nothing.
+ * Education 3-column credential bento grid.
  */
 const Education = () => {
   if (education.length === 0) return null;
@@ -18,7 +17,7 @@ const Education = () => {
         <ul className="ed-grid">
           {education.map((item) => (
             <li key={`${item.school}-${item.dateTime}`} className="ed-card">
-              <time className="row-date" dateTime={item.dateTime}>
+              <time className="ed-date-pill" dateTime={item.dateTime}>
                 {item.date}
               </time>
               <div className="ed-school-wrap">
@@ -30,7 +29,7 @@ const Education = () => {
                     rel="noopener noreferrer"
                   >
                     <span>{item.school}</span>
-                    <ArrowUpRight size={14} strokeWidth={1.8} aria-hidden="true" />
+                    <ArrowUpRight size={14} strokeWidth={1.85} aria-hidden="true" />
                   </a>
                 ) : (
                   <span className="ed-school">{item.school}</span>
