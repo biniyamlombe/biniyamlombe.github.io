@@ -414,6 +414,30 @@ export const news = [
 ];
 
 /**
+ * EXPERIENCE
+ *
+ * Internships, externships, and engineering or industry roles. Newest first.
+ * An empty array omits the section.
+ */
+export const experience = [
+  {
+    role: 'Investment Banking Extern',
+    organization: 'iXperience',
+    type: 'Internship',
+    location: 'United States · Remote',
+    start: 'May 2025',
+    startDateTime: '2025-05',
+    end: 'Jun 2025',
+    endDateTime: '2025-06',
+    highlights: [
+      'Completed a 6-week investment banking program, including a client project for Flying Tiger Capital.',
+      'Built Excel financial models, including DCF valuation and scenario analysis.',
+      'Valued AristAI and delivered pitch decks with recommendations.',
+    ],
+  },
+];
+
+/**
  * LEADERSHIP
  *
  * Founding, community, and organizational leadership. Newest first.

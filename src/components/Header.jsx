@@ -3,6 +3,7 @@ import ThemeSwitch from './ThemeSwitch';
 
 const NAV_LINKS = [
   { label: 'Work', href: '#work' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Education', href: '#education' },
   { label: 'Leadership', href: '#leadership' },
   { label: 'News', href: '#news' },

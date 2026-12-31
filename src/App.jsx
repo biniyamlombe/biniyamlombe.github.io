@@ -1,6 +1,7 @@
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Projects from './components/Projects';
+import Experience from './components/Experience';
 import Research from './components/Research';
 import Education from './components/Education';
 import Leadership from './components/Leadership';
@@ -23,6 +24,7 @@ function App() {
       <main className="page" id="content" tabIndex={-1}>
         <Hero />
         <Projects />
+        <Experience />
         <Research />
         <Education />
         <Leadership />
