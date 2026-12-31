@@ -588,12 +588,12 @@ export const leadership = [
     stats: [
       { value: '55+', label: 'Volunteer teachers' },
       { value: '300+', label: 'Students / year' },
-      { value: '40+', label: 'Students funded / yr (2015–2019)' },
+      { value: '40+', label: 'Students supported / yr (2015–2019)' },
     ],
     highlights: [
       'Grew a self-recruited volunteer effort into a structured program run by 55+ volunteer teachers.',
       'Serve 300+ disadvantaged students a year with free tutoring, mentorship, and school supplies.',
-      'Raised funds annually (2015–2019) to support 40+ students from low-income families.',
+      'Mobilized the teaching team, families, and donors (2015–2019) to provide educational materials for 40+ students who could not afford them each year.',
     ],
   },
   {
