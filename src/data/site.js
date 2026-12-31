@@ -170,11 +170,30 @@ export const honors = [
     href: 'https://mccallmacbainscholars.org/2024-finalists/',
   },
   {
+    title: 'New Enterprise Competition Ideation Fund',
+    issuer: 'University of Bristol Career Office',
+    date: 'Jan 2023',
+    dateTime: '2023-01',
+    href: 'https://navigatr.app/badge/2038/university-of-bristol-new-enterprise-competition-ideation-fund',
+  },
+  {
     title: 'FACE Pius Adesanmi Memorial Student Award Finalist',
     issuer: 'FACE 2020',
     date: 'Jun 2020',
     dateTime: '2020-06',
     href: 'https://folukeafrica.com/face-2020-forever-africa-online/biniyam-lombe/',
+  },
+  {
+    title: 'Think Big Scholarship',
+    issuer: 'University of Bristol',
+    date: 'Oct 2019',
+    dateTime: '2019-10',
+  },
+  {
+    title: 'AAI Full-Ride Scholarship',
+    issuer: 'Fully funded undergraduate scholarship (selected among 200 applicants in Ethiopia)',
+    date: 'Jul 2017',
+    dateTime: '2017-07',
   },
 ];
 
