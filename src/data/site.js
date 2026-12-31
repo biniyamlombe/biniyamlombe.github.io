@@ -133,8 +133,8 @@ export const education = [
   {
     school: 'University of Bristol',
     degree: 'Cert. International Foundation Programme (STEM), Electrical and Electronic Engineering',
-    date: '2018 – 2019',
-    dateTime: '2019',
+    date: 'Jun 2019',
+    dateTime: '2019-06',
     href: 'https://www.bristol.ac.uk/',
     detail: 'First Class (81%).',
   },
