@@ -54,13 +54,15 @@ function applyTheme(next) {
 }
 
 /**
- * Minimal keyboard-first Command Palette (⌘K / Ctrl+K).
+ * Accessible keyboard-first Command Palette (⌘K / Ctrl+K) with
+ * focus restoration, focus trap, and aria-activedescendant support.
  */
 const CommandMenu = ({ open, onClose }) => {
   const [query, setQuery] = useState('');
   const [activeIndex, setActiveIndex] = useState(0);
   const [copied, setCopied] = useState(false);
   const inputRef = useRef(null);
+  const listRef = useRef(null);
 
   const items = useMemo(() => {
     const cv = site.contacts.find((c) => c.icon === 'cv');
@@ -164,19 +166,31 @@ const CommandMenu = ({ open, onClose }) => {
     );
   }, [items, query]);
 
+  const safeIndex = filtered.length > 0 ? Math.min(activeIndex, filtered.length - 1) : 0;
+  const activeOptionId = filtered[safeIndex] ? `cmd-opt-${filtered[safeIndex].id}` : undefined;
+
   useEffect(() => {
     if (!open) return undefined;
+    const previouslyFocused = document.activeElement;
     inputRef.current?.focus();
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+
     return () => {
       document.body.style.overflow = prevOverflow;
+      if (previouslyFocused instanceof HTMLElement) {
+        previouslyFocused.focus();
+      }
     };
   }, [open]);
 
-  if (!open) return null;
+  useEffect(() => {
+    if (!open || !activeOptionId || !listRef.current) return;
+    const el = listRef.current.querySelector(`#${activeOptionId}`);
+    el?.scrollIntoView({ block: 'nearest' });
+  }, [open, activeOptionId]);
 
-  const safeIndex = filtered.length > 0 ? Math.min(activeIndex, filtered.length - 1) : 0;
+  if (!open) return null;
 
   const runItem = (item) => {
     if (!item) return;
@@ -200,6 +214,10 @@ const CommandMenu = ({ open, onClose }) => {
     if (e.key === 'Escape') {
       e.preventDefault();
       onClose();
+    } else if (e.key === 'Tab') {
+      // Keep focus trapped inside the dialog while open.
+      e.preventDefault();
+      inputRef.current?.focus();
     } else if (e.key === 'ArrowDown') {
       e.preventDefault();
       setActiveIndex((prev) => (filtered.length > 0 ? (prev + 1) % filtered.length : 0));
@@ -234,6 +252,11 @@ const CommandMenu = ({ open, onClose }) => {
           <input
             ref={inputRef}
             type="text"
+            role="combobox"
+            aria-expanded="true"
+            aria-controls="cmd-listbox"
+            aria-activedescendant={activeOptionId}
+            aria-autocomplete="list"
             className="cmd-input"
             placeholder="Jump to section, copy email, switch theme..."
             value={query}
@@ -246,9 +269,17 @@ const CommandMenu = ({ open, onClose }) => {
           <kbd className="cmd-kbd">Esc</kbd>
         </div>
 
-        <ul className="cmd-list" role="listbox" aria-label="Commands">
+        <ul
+          id="cmd-listbox"
+          ref={listRef}
+          className="cmd-list"
+          role="listbox"
+          aria-label="Commands"
+        >
           {filtered.length === 0 ? (
-            <li className="cmd-empty">No matching commands.</li>
+            <li className="cmd-empty" role="status">
+              No matching commands.
+            </li>
           ) : (
             filtered.map((item, idx) => {
               const Icon = item.Icon;
@@ -256,6 +287,7 @@ const CommandMenu = ({ open, onClose }) => {
               return (
                 <li
                   key={item.id}
+                  id={`cmd-opt-${item.id}`}
                   role="option"
                   aria-selected={isSelected}
                   className={`cmd-item${isSelected ? ' is-selected' : ''}`}

@@ -42,13 +42,15 @@ const Header = ({ onOpenCommand }) => {
   }, []);
 
   useEffect(() => {
-    if (!activeId || !mobileNavRef.current) return;
-    const activeLink = mobileNavRef.current.querySelector(`a[href="#${activeId}"]`);
+    const nav = mobileNavRef.current;
+    if (!activeId || !nav) return;
+    const activeLink = nav.querySelector(`a[href="#${activeId}"]`);
     if (!activeLink) return;
     const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    activeLink.scrollIntoView({
-      inline: 'center',
-      block: 'nearest',
+    const targetLeft =
+      activeLink.offsetLeft - nav.clientWidth / 2 + activeLink.clientWidth / 2;
+    nav.scrollTo({
+      left: Math.max(0, targetLeft),
       behavior: reduced ? 'auto' : 'smooth',
     });
   }, [activeId]);
