@@ -142,6 +142,43 @@ export const education = [
 ];
 
 /**
+ * HONORS & AWARDS
+ *
+ * Scholarships, fellowships, and major awards. Newest first.
+ * An empty array omits the section.
+ */
+export const honors = [
+  {
+    title: 'Wade Scholarship ($50,000)',
+    issuer: 'Yale University',
+    date: 'Apr 2024',
+    dateTime: '2024-04',
+    href: 'https://wadescholarship.org/',
+  },
+  {
+    title: 'Full-Ride M.S. Scholarship',
+    issuer: 'Yale University',
+    date: 'Mar 2024',
+    dateTime: '2024-03',
+    href: 'https://www.cs.yale.edu/',
+  },
+  {
+    title: 'McCall MacBain Regional Award ($10,000)',
+    issuer: 'McCall MacBain Scholarships',
+    date: 'Feb 2024',
+    dateTime: '2024-02',
+    href: 'https://mccallmacbainscholars.org/2024-finalists/',
+  },
+  {
+    title: 'FACE Pius Adesanmi Memorial Student Award Finalist',
+    issuer: 'FACE 2020',
+    date: 'Jun 2020',
+    dateTime: '2020-06',
+    href: 'https://folukeafrica.com/face-2020-forever-africa-online/biniyam-lombe/',
+  },
+];
+
+/**
  * SELECTED WORK
  *
  * Add objects to this array for SWE / ML hiring. Do not invent projects.
@@ -164,7 +201,7 @@ export const projects = [
     domain: 'NLP · Scaling Laws',
     blurb:
       'With BABEL we trained language models from scratch for Amharic, Yiddish, and Tibetan. We fit a scaling law in the Chinchilla form on a grid of 75 runs for each language and corpus, and compared those models with Qwen2.5 after fine tuning.',
-    stack: ['PyTorch'],
+    stack: ['PyTorch', 'Transformers', 'BPE', 'SLURM'],
     href: 'https://github.com/biniyamlombe/BABEL',
     links: [
       { label: 'Code', href: 'https://github.com/biniyamlombe/BABEL' },
@@ -175,7 +212,7 @@ export const projects = [
     domain: 'Vision · Fairness',
     blurb:
       'We benchmarked DeepFace models on LFW. We measured how blur, compression, noise, and brightness change verification accuracy and the gaps by race and gender.',
-    stack: ['DeepFace'],
+    stack: ['Python', 'DeepFace', 'TensorFlow', 'Fairlearn'],
     href: 'https://github.com/apurvagyan/fair-recognition',
     links: [
       { label: 'Code', href: 'https://github.com/apurvagyan/fair-recognition' },
@@ -186,7 +223,7 @@ export const projects = [
     domain: 'BioML · Multimodal',
     blurb:
       'AMIST integrates gene expression and H&E histology for spatial transcriptomics. We align the two with contrastive learning, then fine tune a masked graph autoencoder so the model can identify spatial niches in tissue.',
-    stack: ['PyTorch'],
+    stack: ['PyTorch', 'Contrastive Learning', 'Graph Autoencoder'],
     href: 'https://github.com/biniyamlombe/AMIST',
     links: [
       { label: 'Code', href: 'https://github.com/biniyamlombe/AMIST' },

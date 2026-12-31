@@ -5,6 +5,7 @@ import OpenSource from './components/OpenSource';
 import Experience from './components/Experience';
 import Research from './components/Research';
 import Education from './components/Education';
+import Honors from './components/Honors';
 import Leadership from './components/Leadership';
 import News from './components/News';
 import Publications from './components/Publications';
@@ -28,6 +29,7 @@ function App() {
         <Experience />
         <Research />
         <Education />
+        <Honors />
         <Leadership />
         <News />
         <Publications />
