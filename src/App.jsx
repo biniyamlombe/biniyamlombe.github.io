@@ -1,6 +1,7 @@
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Projects from './components/Projects';
+import OpenSource from './components/OpenSource';
 import Experience from './components/Experience';
 import Research from './components/Research';
 import Education from './components/Education';
@@ -13,9 +14,7 @@ import BeyondWork from './components/BeyondWork';
 import Footer from './components/Footer';
 
 /**
- * Page shell: sticky top navbar + centered single-column editorial flow.
- * Section order prioritizes SWE / ML hiring:
- * Hero -> Selected work -> Interests -> Education -> News -> Publications -> Teaching -> Service.
+ * Page shell: floating glass navbar + centered editorial-tech flow.
  */
 function App() {
   return (
@@ -25,6 +24,7 @@ function App() {
       <main className="page" id="content" tabIndex={-1}>
         <Hero />
         <Projects />
+        <OpenSource />
         <Experience />
         <Research />
         <Education />

@@ -195,6 +195,53 @@ export const projects = [
 ];
 
 /**
+ * OPEN SOURCE
+ *
+ * Open-source organizations and repositories you contribute to.
+ * An empty array omits the section.
+ */
+export const openSource = [
+  {
+    role: 'Open Source Contributor',
+    organization: 'NEURON Simulator (neuronsimulator/nrn)',
+    href: 'https://github.com/neuronsimulator/nrn',
+    stack: ['C++', 'Python C-API', 'CMake'],
+    summary:
+      'Merged core C++ and Python C-API fixes to the NEURON simulation environment, improving Python 3.15 ABI3 compatibility, reference counting, error propagation, and CMake 4 build support.',
+    prs: [
+      {
+        number: '#4031',
+        title: 'Update CLI11 to 2.7.2 to fix CMake 4 deprecation warnings',
+        href: 'https://github.com/neuronsimulator/nrn/pull/4031',
+      },
+      {
+        number: '#4030',
+        title: 'ParallelContext: keep the Python error text when a job fails',
+        href: 'https://github.com/neuronsimulator/nrn/pull/4030',
+      },
+      {
+        number: '#4013',
+        title: 'nrnpyenv: quote Python executable paths containing spaces',
+        href: 'https://github.com/neuronsimulator/nrn/pull/4013',
+      },
+      {
+        number: '#4012',
+        title: 'netcvode: unref temporary Python cell wrappers from nrn_sec2cell',
+        href: 'https://github.com/neuronsimulator/nrn/pull/4012',
+      },
+      {
+        number: '#4011',
+        title: 'nrnpython: replace PyWeakref_GetObject with ABI3-safe helper for Python 3.15',
+        href: 'https://github.com/neuronsimulator/nrn/pull/4011',
+      },
+    ],
+    links: [
+      { label: 'GitHub', href: 'https://github.com/neuronsimulator' },
+    ],
+  },
+];
+
+/**
  * TEACHING
  *
  * Add courses newest first. Copy an object below.
