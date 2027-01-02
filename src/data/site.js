@@ -624,6 +624,21 @@ export const experience = [
     ],
   },
   {
+    role: 'Machine Learning Researcher',
+    organization: 'Yale Vision Lab',
+    type: 'Internship',
+    location: 'New Haven, CT · On-site',
+    start: 'May 2025',
+    startDateTime: '2025-05',
+    end: 'Aug 2025',
+    endDateTime: '2025-08',
+    highlights: [
+      'Built end-to-end PyTorch computer-vision pipelines using ResNet, VGG, and U-Net for surgical video analysis and real-time instrument tracking, achieving 96% F1 on manipulator localization.',
+      'Processed 29,400+ video frames through a versioned data pipeline with validation and integrity checks.',
+      'Applied deep learning, computer vision, model training, model evaluation, data pipelines, and MLOps workflows.',
+    ],
+  },
+  {
     role: 'Investment Banking Extern',
     organization: 'iXperience',
     type: 'Internship',
