@@ -126,16 +126,16 @@ export const education = [
   {
     school: 'University of Bristol',
     degree: 'B.Eng. in Electrical and Electronic Engineering',
-    date: 'Jun 2022',
-    dateTime: '2022-06',
+    date: 'Jul 2022',
+    dateTime: '2022-07',
     href: 'https://www.bristol.ac.uk/',
     detail: 'First Class Honours.',
   },
   {
     school: 'University of Bristol',
     degree: 'Cert. International Foundation Programme (STEM)',
-    date: 'Jun 2019',
-    dateTime: '2019-06',
+    date: 'Jul 2019',
+    dateTime: '2019-07',
     href: 'https://www.bristol.ac.uk/',
     detail: 'First Class (81%).',
   },
@@ -579,8 +579,8 @@ export const news = [
     ],
   },
   {
-    date: 'Jun 2022',
-    dateTime: '2022-06',
+    date: 'Jul 2022',
+    dateTime: '2022-07',
     parts: [
       { text: 'Completed my B.Eng. in Electrical and Electronic Engineering at the ' },
       { text: 'University of Bristol', href: 'https://www.bristol.ac.uk/' },
