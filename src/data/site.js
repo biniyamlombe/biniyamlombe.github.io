@@ -35,15 +35,15 @@ export const site = {
   email: 'biniyam.lombe@yale.edu',
   location: 'New Haven, CT',
   mapsUrl: 'https://maps.app.goo.gl/WSAzsdBWbeH9uUxF9',
-  availability: 'Open to SWE / ML roles',
+  availability: 'Incoming, IFC (World Bank Group)',
   schoolHref: 'https://www.cs.yale.edu/',
   // Public site origin. Also update public/robots.txt and public/sitemap.xml if this changes.
   url: 'https://biniyamlombe.github.io/',
   // Search snippet. The link-preview blurb is `summary`.
   description:
-    'Biniyam Lombe, Machine Learning Researcher at Yale (M.S. CS). Trustworthy machine learning, privacy, and security. Open to SWE / ML roles.',
+    'Biniyam Lombe, incoming at International Finance Corporation (IFC), World Bank Group, and Machine Learning Researcher at Yale (M.S. CS). Machine learning, privacy, and security.',
   summary:
-    'Machine Learning Researcher at Yale (M.S. CS). Trustworthy ML, privacy, and security. Open to SWE / ML roles.',
+    'Incoming at IFC (World Bank Group) & Machine Learning Researcher at Yale (M.S. CS).',
   alumniOf: [
     { name: 'Yale University', url: 'https://www.cs.yale.edu/' },
     { name: 'University of Bristol', url: 'https://www.bristol.ac.uk/' },
@@ -228,6 +228,30 @@ export const honors = [
  * }
  */
 export const projects = [
+  {
+    title: 'Cite',
+    domain: 'Full-Stack · Systems',
+    blurb:
+      'Rental housing law navigator that extracts rules from a legal corpus, checks which ordinances apply to an address on a given date, and tracks law changes. Every answer carries an exact quote from the source and returns unknown rather than guessing.',
+    stack: ['TypeScript', 'PostgreSQL', 'Docker', 'Cloud Run', 'Vercel'],
+    href: 'https://cite-eight.vercel.app',
+    links: [
+      { label: 'Live', href: 'https://cite-eight.vercel.app' },
+      { label: 'Code', href: 'https://github.com/biniyamlombe/cite' },
+    ],
+  },
+  {
+    title: 'Hagglr',
+    domain: 'Voice Agents · Full-Stack',
+    blurb:
+      'Calls moving companies in parallel with ElevenLabs voice agents, pulls itemized quotes from the transcripts, negotiates using real competing bids, and returns a ranked comparison backed by the call transcripts.',
+    stack: ['Python', 'FastAPI', 'React', 'TypeScript', 'ElevenLabs', 'OpenAI'],
+    href: 'https://hagglr-frontend.onrender.com/',
+    links: [
+      { label: 'Live', href: 'https://hagglr-frontend.onrender.com/' },
+      { label: 'Code', href: 'https://github.com/biniyamlombe/hagglr' },
+    ],
+  },
   {
     title: 'Beyond Chinchilla: Scaling Laws Break Down for Truly Low-Resource Languages',
     domain: 'NLP · Scaling Laws',
@@ -466,6 +490,15 @@ export const publications = [];
  */
 export const news = [
   {
+    date: 'Jan 2027',
+    dateTime: '2027-01',
+    parts: [
+      { text: 'Joining the ' },
+      { text: 'International Finance Corporation (IFC)', href: 'https://www.ifc.org/' },
+      { text: ', World Bank Group, in CIT Architecture & Technology.' },
+    ],
+  },
+  {
     date: 'Oct 2026',
     dateTime: '2026-10',
     parts: [
@@ -572,6 +605,15 @@ export const news = [
  * An empty array omits the section.
  */
 export const experience = [
+  {
+    role: 'CIT Architecture & Technology',
+    organization: 'International Finance Corporation (IFC), World Bank Group',
+    type: 'Incoming',
+    start: 'Jan 2027',
+    startDateTime: '2027-01',
+    current: true,
+    href: 'https://www.ifc.org/',
+  },
   {
     role: 'Machine Learning Researcher',
     organization: 'Yale University',

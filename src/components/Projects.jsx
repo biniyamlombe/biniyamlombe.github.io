@@ -17,7 +17,7 @@ const Projects = () => {
         <ul className="work-bento">
           {projects.map((project, index) => {
             const TitleTag = project.href ? 'a' : 'span';
-            const featured = index === 0 && projects.length > 1;
+            const featured = index === 0 && projects.length % 2 === 1 && projects.length > 1;
             return (
               <li
                 key={project.title}

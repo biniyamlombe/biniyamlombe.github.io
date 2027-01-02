@@ -61,9 +61,9 @@ const Hero = () => {
             </h1>
 
             <p className="hero-sub hero-stagger" style={{ '--stagger': 2 }}>
-              <span>Machine Learning Researcher</span>
+              <span>IFC, World Bank Group</span>
               <span className="sep" aria-hidden="true">/</span>
-              <span>{site.role}</span>
+              <span>ML Researcher, Yale</span>
               <span className="sep" aria-hidden="true">/</span>
               <a
                 className="location-link"
@@ -78,17 +78,21 @@ const Hero = () => {
 
             <div className="hero-prose hero-stagger" style={{ '--stagger': 3 }}>
               <p>
-                I am a Machine Learning Researcher at{' '}
+                I am joining the{' '}
+                <a href="https://www.ifc.org/" target="_blank" rel="noopener noreferrer">
+                  International Finance Corporation (IFC)
+                </a>
+                , World Bank Group, in CIT Architecture &amp; Technology in January 2027,
+                while continuing my work as a Machine Learning Researcher at{' '}
                 <a href={site.schoolHref} target="_blank" rel="noopener noreferrer">
                   {site.school}
                 </a>
-                , where I recently completed my {site.degree}. I work on machine learning
-                that is capable and trustworthy: building models and evaluation pipelines
-                across language, vision, and geospatial domains while protecting the
-                people whose data trains them.
+                , where I recently completed my {site.degree}.
               </p>
               <p>
-                I am open to software engineering and machine learning roles. The fastest
+                I work on machine learning that is capable and trustworthy: building
+                models and evaluation pipelines across language, vision, and geospatial
+                domains while protecting the people whose data trains them. The fastest
                 way to reach me is by <a href={`mailto:${site.email}`}>email</a>.
               </p>
             </div>

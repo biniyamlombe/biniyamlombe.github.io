@@ -116,7 +116,7 @@ function siteMeta() {
   <image href="${escapeHtml(headshot)}" x="0" y="0" width="630" height="630" preserveAspectRatio="xMidYMid slice"/>
   <rect x="630" width="2" height="630" fill="#e4e4e7"/>
   <text x="688" y="236" fill="#111113" font-family="Outfit" font-size="60" font-weight="600">${escapeHtml(site.name)}</text>
-  <text x="688" y="294" fill="#1d4ed8" font-family="Outfit" font-size="26" font-weight="500">Machine Learning Researcher · ${escapeHtml(site.role)}</text>
+  <text x="688" y="294" fill="#1d4ed8" font-family="Outfit" font-size="25" font-weight="500">${escapeHtml(site.availability)}</text>
   ${summary}
   <text x="688" y="556" fill="#63636e" font-family="Outfit" font-size="20">biniyamlombe.github.io</text>
 </svg>`;
