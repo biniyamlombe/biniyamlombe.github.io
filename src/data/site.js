@@ -607,6 +607,23 @@ export const experience = [
     ],
   },
   {
+    role: 'Head Teaching Assistant',
+    organization: 'AddisCoder',
+    type: 'Full-time',
+    location: 'Addis Ababa, Ethiopia · On-site',
+    start: 'Jul 2025',
+    startDateTime: '2025-07',
+    end: 'Aug 2025',
+    endDateTime: '2025-08',
+    href: 'https://www.addiscoder.com/',
+    highlights: [
+      'Returned for a third consecutive summer with AddisCoder, progressing from Teaching Assistant (2023, 2024) to Head Teaching Assistant (2025).',
+      'Led a team of 30 Teaching Assistants as Head TA for AddisCoder 2025, coordinating instruction for 125 Ethiopian high school students in Python programming and algorithms.',
+      'Reviewed TA applications and selected top-performing students for admission to the 2025 program.',
+      'Taught programming and algorithm fundamentals in Python across all three summers, including recursion, graphs, and memoization, providing hands-on guidance to strengthen student learning outcomes.',
+    ],
+  },
+  {
     role: 'Investment Banking Extern',
     organization: 'iXperience',
     type: 'Internship',
