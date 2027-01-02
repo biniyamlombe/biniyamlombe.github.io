@@ -82,8 +82,8 @@ const Hero = () => {
                 <a href="https://www.ifc.org/" target="_blank" rel="noopener noreferrer">
                   International Finance Corporation (IFC)
                 </a>
-                , World Bank Group, in CIT Architecture &amp; Technology in January 2027,
-                while continuing my work as a Machine Learning Researcher at{' '}
+                , World Bank Group, as an intern in CIT Architecture &amp; Technology in
+                January 2027, while continuing my work as a Machine Learning Researcher at{' '}
                 <a href={site.schoolHref} target="_blank" rel="noopener noreferrer">
                   {site.school}
                 </a>

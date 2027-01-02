@@ -35,15 +35,15 @@ export const site = {
   email: 'biniyam.lombe@yale.edu',
   location: 'New Haven, CT',
   mapsUrl: 'https://maps.app.goo.gl/WSAzsdBWbeH9uUxF9',
-  availability: 'Incoming, IFC (World Bank Group)',
+  availability: 'Incoming Intern, IFC (World Bank Group)',
   schoolHref: 'https://www.cs.yale.edu/',
   // Public site origin. Also update public/robots.txt and public/sitemap.xml if this changes.
   url: 'https://biniyamlombe.github.io/',
   // Search snippet. The link-preview blurb is `summary`.
   description:
-    'Biniyam Lombe, incoming at International Finance Corporation (IFC), World Bank Group, and Machine Learning Researcher at Yale (M.S. CS). Machine learning, privacy, and security.',
+    'Biniyam Lombe, incoming intern at International Finance Corporation (IFC), World Bank Group, and Machine Learning Researcher at Yale (M.S. CS). Machine learning, privacy, and security.',
   summary:
-    'Incoming at IFC (World Bank Group) & Machine Learning Researcher at Yale (M.S. CS).',
+    'Incoming Intern at IFC (World Bank Group) & Machine Learning Researcher at Yale (M.S. CS).',
   alumniOf: [
     { name: 'Yale University', url: 'https://www.cs.yale.edu/' },
     { name: 'University of Bristol', url: 'https://www.bristol.ac.uk/' },
@@ -495,7 +495,7 @@ export const news = [
     parts: [
       { text: 'Joining the ' },
       { text: 'International Finance Corporation (IFC)', href: 'https://www.ifc.org/' },
-      { text: ', World Bank Group, in CIT Architecture & Technology.' },
+      { text: ', World Bank Group, as an intern in CIT Architecture & Technology.' },
     ],
   },
   {
@@ -606,9 +606,9 @@ export const news = [
  */
 export const experience = [
   {
-    role: 'CIT Architecture & Technology',
+    role: 'CIT Architecture & Technology Intern',
     organization: 'International Finance Corporation (IFC), World Bank Group',
-    type: 'Incoming',
+    type: 'Internship',
     start: 'Jan 2027',
     startDateTime: '2027-01',
     current: true,
