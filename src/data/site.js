@@ -590,6 +590,23 @@ export const experience = [
     ],
   },
   {
+    role: 'Graduate Teaching Fellow',
+    organization: 'Yale University',
+    type: 'Part-time',
+    location: 'New Haven, CT · On-site',
+    start: 'Aug 2024',
+    startDateTime: '2024-08',
+    end: 'May 2026',
+    endDateTime: '2026-05',
+    href: 'https://www.cs.yale.edu/',
+    highlights: [
+      'Taught and supported 300+ students across Data Structures & Programming Techniques, Artificial Intelligence, Database Systems, and Automated Decision Systems.',
+      'Led office hours, debugging sessions, and code reviews covering Python, C, SQL, algorithms, data structures, memory management, database design, query optimization, and responsible AI.',
+      'Built automated grading workflows in Python and C, reducing grading time by 40% while improving consistency and feedback turnaround.',
+      'Mentored students through technical problem solving, system design, and communicating complex ideas clearly.',
+    ],
+  },
+  {
     role: 'Investment Banking Extern',
     organization: 'iXperience',
     type: 'Internship',
